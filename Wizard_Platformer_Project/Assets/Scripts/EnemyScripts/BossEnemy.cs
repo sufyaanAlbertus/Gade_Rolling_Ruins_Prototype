@@ -1,75 +1,179 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class BossEnemy : EnemyBase
 {
-    [Header("Boss Patrol")]
+    [Header("Boss Graph Patrol")]
     public Transform[] waypoints;
+    public List<EdgeEntry> edges = new List<EdgeEntry>();
+    public int startNodeIndex = 0;
+
+    [Header("Boss Health")]
+    public int maxHits = 5;
+    public float hitFlashDuration = 0.3f;
 
     [Header("Boss Settings")]
-    [Tooltip("Boss only changes direction at Intersection-tagged waypoints.")]
-    public bool intersectionOnly = true;
+    public float reachDistance = 1.2f;
+    [Tooltip("Seconds the boss waits at each waypoint before moving on.")]
+    public float waitAtWaypoint = 2f;
 
-    private WaypointLinkedList _waypointList = new WaypointLinkedList();
-    private int   _currentIndex  = 0;
-    private float _reachDistance = 0.8f;
+    [System.Serializable]
+    public struct EdgeEntry
+    {
+        public int from;
+        public int to;
+    }
+
+    private WaypointGraph _graph = new WaypointGraph();
+    private int _currentNodeIndex;
+    private bool _graphReady = false;
+    private bool _agentReady = false;
+    private bool _isWaiting = false;
+
+    private int _hitsRemaining;
+    private bool _isFlashing = false;
+    private Renderer _renderer;
+    private Color _originalColor;
 
     protected override void OnSpawn()
     {
         base.OnSpawn();
-        if (waypoints == null || waypoints.Length == 0) return;
-        foreach (Transform wp in waypoints) _waypointList.Append(wp);
-        SetDestination(_currentIndex);
+
+        _hitsRemaining = maxHits;
+        _renderer = GetComponentInChildren<Renderer>();
+        if (_renderer != null) _originalColor = _renderer.material.color;
+
+        BuildGraph();
+        StartCoroutine(InitAfterFrame());
+    }
+
+    private IEnumerator InitAfterFrame()
+    {
+        yield return null;
+
+        if (_agent != null && _agent.isOnNavMesh)
+        {
+            _agent.speed = speed;
+            _agentReady = true;
+            SetDestination(_currentNodeIndex);
+            Debug.Log($"[BossEnemy] Ready — starting at node {_currentNodeIndex}");
+        }
+        else
+        {
+            Debug.LogError("[BossEnemy] NavMeshAgent NOT on NavMesh!");
+        }
+    }
+
+    private void BuildGraph()
+    {
+        if (waypoints == null || waypoints.Length == 0)
+        {
+            Debug.LogError("[BossEnemy] No waypoints assigned!");
+            return;
+        }
+
+        foreach (Transform wp in waypoints)
+            _graph.AddNode(wp);
+
+        foreach (EdgeEntry e in edges)
+            _graph.AddEdge(e.from, e.to);
+
+        _currentNodeIndex = Mathf.Clamp(startNodeIndex, 0, waypoints.Length - 1);
+        _graphReady = true;
     }
 
     public override void Move()
     {
-        if (_waypointList.IsEmpty) return;
-        Transform target = _waypointList.GetWaypoint(_currentIndex);
-        if (target == null) return;
+        if (!_graphReady || !_agentReady || _isWaiting) return;
+        if (_agent == null || !_agent.isOnNavMesh) return;
+        if (_agent.pathPending) return;
 
-        float dist = Vector3.Distance(transform.position, target.position);
-        if (dist <= _reachDistance)
-        {
-            
-            bool canAdvance = !intersectionOnly || target.CompareTag("Intersection");
-            if (canAdvance)
-            {
-                _currentIndex = _waypointList.GetNextIndex(_currentIndex);
-                SetDestination(_currentIndex);
-            }
-        }
+        float dist = _agent.remainingDistance;
+        if (dist == Mathf.Infinity || dist > reachDistance) return;
+
+        // Reached waypoint — stop and wait before picking next
+        StartCoroutine(WaitThenAdvance());
     }
 
-    public override void Attack()
+    private IEnumerator WaitThenAdvance()
     {
-        Debug.Log($"[BossEnemy] {name}: contact â€” player loses life.");
-        GameManager.Instance?.LoseLife();
-    }
+        _isWaiting = true;
+        _agent.ResetPath();
+        _agent.velocity = Vector3.zero;
 
-    public override void Die()
-    {
-        Debug.Log($"[BossEnemy] {name}: boss defeated.");
-        Destroy(gameObject);
+        Debug.Log($"[BossEnemy] Waiting {waitAtWaypoint}s at node {_currentNodeIndex}");
+        yield return new WaitForSeconds(waitAtWaypoint);
+
+        _currentNodeIndex = _graph.GetRandomNextIndex(_currentNodeIndex);
+        SetDestination(_currentNodeIndex);
+        Debug.Log($"[BossEnemy] Moving to node {_currentNodeIndex}: " +
+                  $"{_graph.GetWaypoint(_currentNodeIndex)?.name}");
+
+        _isWaiting = false;
     }
 
     private void SetDestination(int index)
     {
-        Transform wp = _waypointList.GetWaypoint(index);
-        if (wp != null && _agent != null && _agent.isOnNavMesh)
-            _agent.SetDestination(wp.position);
+        Transform wp = _graph.GetWaypoint(index);
+        if (wp == null || _agent == null || !_agent.isOnNavMesh) return;
+        _agent.SetDestination(wp.position);
     }
+
+    // -----------------------------------------------------------------------
+    // Hit — called by PlayerProjectile on collision
+    // -----------------------------------------------------------------------
+
+    public void TakeHit()
+    {
+        if (_hitsRemaining <= 0) return;
+
+        _hitsRemaining--;
+        Debug.Log($"[BossEnemy] HIT! {_hitsRemaining}/{maxHits} remaining.");
+
+        if (_hitsRemaining <= 0)
+            Die();
+        else if (!_isFlashing)
+            StartCoroutine(HitFlash());
+    }
+
+    private IEnumerator HitFlash()
+    {
+        _isFlashing = true;
+        if (_renderer != null) _renderer.material.color = Color.white;
+        yield return new WaitForSeconds(hitFlashDuration);
+        if (_renderer != null) _renderer.material.color = _originalColor;
+        _isFlashing = false;
+    }
+
+    public override void Attack() { }
+
+    public override void Die()
+    {
+        Debug.Log("[BossEnemy] Boss defeated!");
+        GameManager.Instance?.AddCoin(5);
+        Destroy(gameObject);
+    }
+
+    public int HitsRemaining => _hitsRemaining;
+    public int MaxHits => maxHits;
 
     private void OnDrawGizmos()
     {
-        if (waypoints == null || waypoints.Length < 2) return;
-        Gizmos.color = Color.magenta;
+        if (waypoints == null) return;
         for (int i = 0; i < waypoints.Length; i++)
         {
             if (waypoints[i] == null) continue;
+            Gizmos.color = (i == startNodeIndex) ? Color.green : Color.magenta;
             Gizmos.DrawSphere(waypoints[i].position, 0.35f);
-            int next = (i + 1) % waypoints.Length;
-            if (waypoints[next] != null)
-                Gizmos.DrawLine(waypoints[i].position, waypoints[next].position);
+        }
+        if (edges == null) return;
+        Gizmos.color = Color.yellow;
+        foreach (EdgeEntry e in edges)
+        {
+            if (e.from < waypoints.Length && e.to < waypoints.Length &&
+                waypoints[e.from] != null && waypoints[e.to] != null)
+                Gizmos.DrawLine(waypoints[e.from].position, waypoints[e.to].position);
         }
     }
 }

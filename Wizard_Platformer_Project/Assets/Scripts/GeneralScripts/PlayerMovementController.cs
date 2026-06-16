@@ -27,12 +27,7 @@ public class PlayerMovementController : MonoBehaviour
     [Header("References")]
     public Transform cameraTransform;
 
-    // -----------------------------------------------------------------------
-    // Animation
-    // -----------------------------------------------------------------------
     private Animator _animator;
-
-    // Animator parameter hashes — faster than string lookup every frame
     private static readonly int HashSpeed = Animator.StringToHash("Speed");
     private static readonly int HashIsSprinting = Animator.StringToHash("IsSprinting");
     private static readonly int HashIsGrounded = Animator.StringToHash("IsGrounded");
@@ -40,9 +35,6 @@ public class PlayerMovementController : MonoBehaviour
     private static readonly int HashInteract = Animator.StringToHash("Interact");
     private static readonly int HashPickUp = Animator.StringToHash("PickUp");
 
-    // -----------------------------------------------------------------------
-    // Private state
-    // -----------------------------------------------------------------------
     private CharacterController _controller;
     private PlayerControls _controls;
 
@@ -65,9 +57,7 @@ public class PlayerMovementController : MonoBehaviour
     private Vector3 _lastPlatformPos;
     private Vector3 _platformDelta;
 
-    // -----------------------------------------------------------------------
-    // Unity Lifecycle
-    // -----------------------------------------------------------------------
+    private bool _isFalling = false;
 
     private void Awake()
     {
@@ -89,9 +79,6 @@ public class PlayerMovementController : MonoBehaviour
         _controls.Player.Jump.performed += ctx => _jumpPressed = true;
         _controls.Player.Sprint.performed += ctx => _sprintHeld = true;
         _controls.Player.Sprint.canceled += ctx => _sprintHeld = false;
-
-        // Interact and PickUp trigger animations from NPCInteractable / LevelKey
-        // but we expose them here so any system can call TriggerInteract() / TriggerPickUp()
     }
 
     private void OnDisable()
@@ -101,7 +88,6 @@ public class PlayerMovementController : MonoBehaviour
 
     private void Update()
     {
-        // Freeze until game starts
         if (GameManager.Instance == null || !GameManager.Instance.IsRunning())
         {
             _moveInput = Vector2.zero;
@@ -127,51 +113,28 @@ public class PlayerMovementController : MonoBehaviour
 
         _jumpPressed = false;
 
-        if (transform.position.y < -10f)
-            GetComponent<PlayerRespawn>()?.Respawn();
-    }
+        if (transform.position.y < -10f && !_isFalling)
+        {
+            _isFalling = true;
+            GameManager.Instance?.LoseLife();
+        }
 
-    // -----------------------------------------------------------------------
-    // Animator — called every frame
-    // -----------------------------------------------------------------------
+        if (transform.position.y > -8f)
+            _isFalling = false;
+    }
 
     private void UpdateAnimator(float speed, bool sprinting)
     {
         if (_animator == null) return;
-
-        // Speed (0 = idle, 0–moveSpeed = walk, > moveSpeed = sprint)
         _animator.SetFloat(HashSpeed, speed, 0.1f, Time.deltaTime);
-
-        // Grounded
         _animator.SetBool(HashIsGrounded, _isGrounded);
-
-        // Sprint
         _animator.SetBool(HashIsSprinting, sprinting && speed > 0.1f);
-
-        // Jump trigger — fire once when leaving ground via jump
         if (!_wasGrounded && !_isGrounded && _yVelocity > 0)
             _animator.SetTrigger(HashJump);
     }
 
-    // -----------------------------------------------------------------------
-    // Public trigger methods — called by NPCInteractable, LevelKey, etc.
-    // -----------------------------------------------------------------------
-
-    /// <summary>Call this when the player presses Interact near an NPC.</summary>
-    public void TriggerInteract()
-    {
-        _animator?.SetTrigger(HashInteract);
-    }
-
-    /// <summary>Call this when the player collects a coin or key.</summary>
-    public void TriggerPickUp()
-    {
-        _animator?.SetTrigger(HashPickUp);
-    }
-
-    // -----------------------------------------------------------------------
-    // Platform detection
-    // -----------------------------------------------------------------------
+    public void TriggerInteract() => _animator?.SetTrigger(HashInteract);
+    public void TriggerPickUp() => _animator?.SetTrigger(HashPickUp);
 
     private void DetectPlatform()
     {
@@ -208,10 +171,6 @@ public class PlayerMovementController : MonoBehaviour
         if (_platformDelta != Vector3.zero)
             _controller.Move(_platformDelta);
     }
-
-    // -----------------------------------------------------------------------
-    // Movement
-    // -----------------------------------------------------------------------
 
     private void GroundCheck()
     {
@@ -250,8 +209,8 @@ public class PlayerMovementController : MonoBehaviour
                 cameraTransform.eulerAngles.y;
 
             Quaternion rotation = Quaternion.Euler(0f, targetAngle, 0f);
-            transform.rotation = Quaternion.Lerp(transform.rotation, rotation,
-                                                   rotationSpeed * Time.deltaTime);
+            transform.rotation = Quaternion.Lerp(
+                transform.rotation, rotation, rotationSpeed * Time.deltaTime);
             _velocity = rotation * Vector3.forward * _currentSpeed;
         }
         else
@@ -267,6 +226,9 @@ public class PlayerMovementController : MonoBehaviour
             _yVelocity = jumpForce;
             _jumpBufferTimer = 0;
             _coyoteTimer = 0;
+
+            // --- SFX ---
+            SFXManager.Instance?.Play("jump");
         }
     }
 

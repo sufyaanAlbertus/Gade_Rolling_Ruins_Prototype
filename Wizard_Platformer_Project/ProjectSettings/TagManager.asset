@@ -12,6 +12,8 @@ TagManager:
   - Intersection
   - Enemy
   - EnemyProjectile
+  - 'DefaultSpawnPoint '
+  - PlayerProjectile
   layers:
   - Default
   - TransparentFX

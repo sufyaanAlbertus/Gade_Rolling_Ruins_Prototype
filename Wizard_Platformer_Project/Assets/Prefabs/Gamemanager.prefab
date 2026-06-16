@@ -11,6 +11,8 @@ GameObject:
   - component: {fileID: 7397414237036792916}
   - component: {fileID: 1313414650743588685}
   - component: {fileID: 2737206011587225306}
+  - component: {fileID: 7899060798224753650}
+  - component: {fileID: -1824388947401477451}
   m_Layer: 0
   m_Name: Gamemanager
   m_TagString: Untagged
@@ -48,7 +50,6 @@ MonoBehaviour:
   maxLives: 3
   mainMenuScene: BeginnerLevel
   beginnerScene: BeginnerLevel
-  defaultSpawnPoint: {fileID: 0}
 --- !u!114 &2737206011587225306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -61,3 +62,68 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5ed877863b680634ca6819a297583eb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &7899060798224753650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6290797226153907051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd7aac95edd87a84e88d569527faf55d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  soundEntries:
+  - key: 'coin '
+    clip: {fileID: 8300000, guid: 43f89d0acf5946948a4bfedbbcf33189, type: 3}
+    volume: 0.5
+  - key: player_hurt
+    clip: {fileID: 8300000, guid: 42a5dc02f4f7fa44ab278cb9e65e3ad7, type: 3}
+    volume: 0.5
+  - key: game_over
+    clip: {fileID: 8300000, guid: 0a2287d4eb3df034e9bdb63790651ab2, type: 3}
+    volume: 0.5
+  - key: respawn
+    clip: {fileID: 8300000, guid: c4e8800f64973eb43b83c8c2650d8641, type: 3}
+    volume: 0.5
+  - key: jump
+    clip: {fileID: 8300000, guid: 554fad903edbad24abd2c39b9ffdbc22, type: 3}
+    volume: 0.5
+  - key: platform_activate
+    clip: {fileID: 8300000, guid: 422bd31c02d2ece4dbadf4246050f877, type: 3}
+    volume: 0.5
+  - key: lever_pull
+    clip: {fileID: 8300000, guid: 5511537ff52701e4687d2cbc4950e4e0, type: 3}
+    volume: 0.5
+  - key: door_unlock
+    clip: {fileID: 8300000, guid: d6b1f52deff9b8b4684336f21163ba0d, type: 3}
+    volume: 0.5
+  - key: shoot
+    clip: {fileID: 8300000, guid: 027cceb5da39c1341b2e2db31e200aef, type: 3}
+    volume: 0.8
+  - key: boss_hit
+    clip: {fileID: 8300000, guid: 1456e2e87247f9940911b81425c14131, type: 3}
+    volume: 0.8
+  - key: door_interact
+    clip: {fileID: 8300000, guid: 7f4f079756c59004c9cc3125c9a257f9, type: 3}
+    volume: 0.5
+  - key: checkpoint
+    clip: {fileID: 8300000, guid: 2986c68b5525e174ca96f37b058ae5b7, type: 3}
+    volume: 0.5
+  audioSource: {fileID: 0}
+--- !u!114 &-1824388947401477451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6290797226153907051}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d84650c4df2a86e4ca9bcec19156acb6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  musicClip: {fileID: 8300000, guid: d3f1adf6ea6accd42a324f5c38ebfae2, type: 3}
+  volume: 0.35
+  playOnStart: 1

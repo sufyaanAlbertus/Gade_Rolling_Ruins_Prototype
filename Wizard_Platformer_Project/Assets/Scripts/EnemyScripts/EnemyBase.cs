@@ -12,9 +12,10 @@ public abstract class EnemyBase : MonoBehaviour
     [Header("Detection")]
     public float detectionRange = 5f;
 
-    // Cooldown prevents multiple LoseLife() calls from one contact
+    // FIX: increased cooldown and made it resetable on respawn to stop
+    // immediate re-damage when player respawns near an enemy
     private float _hitCooldown = 0f;
-    private const float HIT_COOLDOWN_TIME = 1.5f;
+    private const float HIT_COOLDOWN_TIME = 2f;
 
     protected NavMeshAgent _agent;
 
@@ -62,36 +63,37 @@ public abstract class EnemyBase : MonoBehaviour
     }
 
     // -----------------------------------------------------------------------
-    // Player contact — all four collision/trigger types covered
+    // Player contact — FIX: cooldown now also checks GameManager guard
     // -----------------------------------------------------------------------
 
     private void HitPlayer()
     {
+        // FIX: don't deal damage if game is not running or a respawn is in progress
+        if (!GameManager.Instance.IsRunning()) return;
         if (_hitCooldown > 0f) return;
+
         _hitCooldown = HIT_COOLDOWN_TIME;
-        Debug.Log($"[EnemyBase] {name} hit player — losing life.");
+        Attack(); // subclass can override for custom contact behaviour
+
+        SFXManager.Instance?.Play("player_hurt");
         GameManager.Instance?.LoseLife();
     }
 
-    // 3D trigger (Is Trigger = ON)
     protected virtual void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player")) HitPlayer();
     }
 
-    // 3D solid collider (Is Trigger = OFF) — this is what NavMeshAgent enemies use
     protected virtual void OnCollisionEnter(Collision collision)
     {
         if (collision.collider.CompareTag("Player")) HitPlayer();
     }
 
-    // 2D trigger
     protected virtual void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player")) HitPlayer();
     }
 
-    // 2D solid collider
     protected virtual void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.collider.CompareTag("Player")) HitPlayer();

@@ -10,15 +10,35 @@ public class PlayerRespawn : MonoBehaviour
 
     private CharacterController characterController;
 
-    private void Start()
+    private void Awake()
     {
         characterController = GetComponent<CharacterController>();
 
-        // ALWAYS start at default spawn
+        // Prevent player from being destroyed on scene reload
+        if (FindObjectsOfType<PlayerRespawn>().Length > 1)
+        {
+            Destroy(gameObject);
+            return;
+        }
+        DontDestroyOnLoad(gameObject);
+    }
+
+    private void OnEnable()
+    {
+        GameManager.RegisterPlayer(this);
+    }
+
+    private void OnDisable()
+    {
+        GameManager.UnregisterPlayer();
+    }
+
+    private void Start()
+    {
         if (defaultSpawnPoint != null)
         {
             currentCheckpoint = defaultSpawnPoint;
-            transform.position = defaultSpawnPoint.position;
+            MoveToPosition(defaultSpawnPoint.position);
         }
         else
         {
@@ -28,7 +48,9 @@ public class PlayerRespawn : MonoBehaviour
 
     public void SetCheckpoint(Transform checkpoint)
     {
+        if (checkpoint == null) return;
         currentCheckpoint = checkpoint;
+        Debug.Log($"[PlayerRespawn] Checkpoint set: {checkpoint.name}");
     }
 
     public void LoseLife()
@@ -38,38 +60,42 @@ public class PlayerRespawn : MonoBehaviour
 
     public void Respawn()
     {
-        Transform spawnPoint = currentCheckpoint != null
-            ? currentCheckpoint
-            : defaultSpawnPoint;
+        Transform spawnPoint = currentCheckpoint != null ? currentCheckpoint
+                             : defaultSpawnPoint != null ? defaultSpawnPoint
+                             : null;
 
         if (spawnPoint == null)
         {
-            Debug.LogWarning("No spawn point assigned!");
+            Debug.LogWarning("[PlayerRespawn] No spawn point assigned!");
             return;
         }
 
+        MoveToPosition(spawnPoint.position);
+        Debug.Log($"[PlayerRespawn] Respawned at: {spawnPoint.name}");
+        SFXManager.Instance?.Play("respawn");
+    }
+
+    public void ResetToDefaultSpawn()
+    {
+        currentCheckpoint = defaultSpawnPoint;
+        if (defaultSpawnPoint != null)
+            MoveToPosition(defaultSpawnPoint.position);
+    }
+
+    private void MoveToPosition(Vector3 position)
+    {
         if (characterController != null)
         {
             characterController.enabled = false;
-            transform.position = spawnPoint.position;
+            transform.position = position;
             characterController.enabled = true;
         }
         else
         {
-            transform.position = spawnPoint.position;
+            transform.position = position;
         }
 
-        Debug.Log("Player respawned at: " + spawnPoint.name);
-    }
-
-    // 🔥 IMPORTANT FOR GAME RESTARTS
-    public void ResetToDefaultSpawn()
-    {
-        currentCheckpoint = defaultSpawnPoint;
-
-        if (defaultSpawnPoint != null)
-        {
-            transform.position = defaultSpawnPoint.position;
-        }
+        Rigidbody rb = GetComponent<Rigidbody>();
+        if (rb != null) rb.linearVelocity = Vector3.zero;
     }
 }

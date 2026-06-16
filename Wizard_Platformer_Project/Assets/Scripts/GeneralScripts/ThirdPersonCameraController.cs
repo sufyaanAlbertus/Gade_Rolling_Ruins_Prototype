@@ -1,5 +1,6 @@
 ﻿using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class ThirdPersonCameraController : MonoBehaviour
 {
@@ -25,29 +26,61 @@ public class ThirdPersonCameraController : MonoBehaviour
 
     private PlayerControls controls;
     private Vector2 lookInput;
-
     private float yaw;
     private float pitch;
-
     private Vector3 positionVelocity;
 
     private void Awake()
     {
         controls = new PlayerControls();
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
-    private void OnEnable()
+    private void OnDestroy()
     {
-        controls.Enable();
+        SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 
-    private void OnDisable()
+    private void OnEnable() { controls.Enable(); }
+    private void OnDisable() { controls.Disable(); }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        controls.Disable();
+        StartCoroutine(RefindTarget());
+    }
+
+    private System.Collections.IEnumerator RefindTarget()
+    {
+        // Clear stale ref immediately so LateUpdate null-guard kicks in
+        target = null;
+
+        yield return null;
+        yield return null;
+        yield return null; // extra frame — player Start() fully done by now
+
+        GameObject player = GameObject.FindGameObjectWithTag("Player");
+        if (player != null && player.transform != null)
+        {
+            target = player.transform;
+            // Only read eulerAngles after confirming transform is alive
+            if (target != null)
+                yaw = target.eulerAngles.y;
+            Debug.Log("[Camera] Target re-found: " + player.name);
+        }
+        else
+        {
+            Debug.LogWarning("[Camera] No GameObject tagged 'Player' found after scene load.");
+        }
     }
 
     private void Start()
     {
+        if (target == null)
+        {
+            GameObject player = GameObject.FindGameObjectWithTag("Player");
+            if (player != null) target = player.transform;
+        }
+
         if (target == null)
         {
             Debug.LogError("Camera missing target!");
@@ -61,7 +94,9 @@ public class ThirdPersonCameraController : MonoBehaviour
 
     private void LateUpdate()
     {
-        // 🔴 HARD STOP when game not running
+        // Unity's == operator catches destroyed objects as null
+        if (target == null) return;
+
         if (GameManager.Instance == null || !GameManager.Instance.IsRunning())
         {
             lookInput = Vector2.zero;
@@ -90,16 +125,15 @@ public class ThirdPersonCameraController : MonoBehaviour
 
         yaw += deltaX;
         pitch -= deltaY;
-
         pitch = Mathf.Clamp(pitch, verticalMinAngle, verticalMaxAngle);
     }
 
     private void HandleCamera()
     {
+        if (target == null) return;
+
         Vector3 targetPoint = target.position + targetOffset;
-
         Quaternion rotation = Quaternion.Euler(pitch, yaw, 0f);
-
         Vector3 desiredPosition = targetPoint + rotation * new Vector3(0, 0, -distance);
 
         transform.position = Vector3.SmoothDamp(
@@ -110,7 +144,6 @@ public class ThirdPersonCameraController : MonoBehaviour
         );
 
         Quaternion lookRot = Quaternion.LookRotation(targetPoint - transform.position);
-
         transform.rotation = Quaternion.Slerp(
             transform.rotation,
             lookRot,

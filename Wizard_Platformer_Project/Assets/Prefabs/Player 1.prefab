@@ -283,8 +283,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   moveSpeed: 1
-  acceleration: 12
-  deceleration: 16
+  sprintSpeed: 2
+  acceleration: 3
+  deceleration: 3
   airControl: 0.5
   rotationSpeed: 3
   jumpForce: 5

@@ -1,0 +1,75 @@
+{
+  "levelName": "Expert",
+  "npcDialogues": [
+    {
+      "npcID": "npc_expert_intro",
+      "dialogueItems": [
+        {
+          "alertName": "Sparky the Bolt",
+          "iconName": "icon_sparky",
+          "dialogue": "Pip! You made it to the Expert level — the most dangerous place in the whole Rolly world! I have been waiting here just for you!"
+        },
+        {
+          "alertName": "Sparky the Bolt",
+          "iconName": "icon_sparky",
+          "dialogue": "See those big platforms standing still? They will not move on their own! Find the levers hidden around the level and pull them to wake the platforms up!"
+        },
+        {
+          "alertName": "Sparky the Bolt",
+          "iconName": "icon_sparky",
+          "dialogue": "Once a platform starts moving, jump on and ride it — the golden key is sitting on one of them! Grab the key and the exit door will unlock!"
+        },
+        {
+          "alertName": "Sparky the Bolt",
+          "iconName": "icon_sparky",
+          "dialogue": "There is also a big scary boss out there patrolling this level. It wanders a branching path and randomly picks which way to go at every crossing. unpredictable!"
+        },
+        {
+          "alertName": "Sparky the Bolt",
+          "iconName": "icon_sparky",
+          "dialogue": "But YOU have a secret weapon! Right click your mouse or squeeze the right trigger on your controller to shoot! Hit the boss Five times and it is finished. Now go get them, Pip!"
+        }
+      ]
+    },
+    {
+      "npcID": "npc_expert_preboss",
+      "dialogueItems": [
+        {
+          "alertName": "Zippy the Zap",
+          "iconName": "icon_zippy",
+          "dialogue": "Pip, wait! The boss is right around the corner. I ran all the way here to warn you — I can feel the ground shaking!"
+        },
+        {
+          "alertName": "Zippy the Zap",
+          "iconName": "icon_zippy",
+          "dialogue": "Remember — right click your mouse or squeeze the right trigger to shoot! It is the only way to take the boss down!"
+        },
+        {
+          "alertName": "Zippy the Zap",
+          "iconName": "icon_zippy",
+          "dialogue": "Five hits and it goes down. Stay out of its way or you will lose a life. You can do this, Pip. I believe in you — now go finish it!"
+        }
+      ]
+    },
+    {
+      "npcID": "npc_expert_postboss",
+      "dialogueItems": [
+        {
+          "alertName": "Glowy the Star",
+          "iconName": "icon_glowy",
+          "dialogue": "PIP! You did it! The boss is gone! I have never seen rolling so brave in all my life!"
+        },
+        {
+          "alertName": "Glowy the Star",
+          "iconName": "icon_glowy",
+          "dialogue": "The whole Rolly world is safe because of you. Every single Rolly friend out there is cheering your name right now!"
+        },
+        {
+          "alertName": "Glowy the Star",
+          "iconName": "icon_glowy",
+          "dialogue": "Now take that key, walk through the Magic Door right beside me, and roll on into legend. You are the greatest roller the world has ever seen, Pip. Truly!"
+        }
+      ]
+    }
+  ]
+}

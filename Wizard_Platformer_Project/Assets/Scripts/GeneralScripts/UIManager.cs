@@ -11,6 +11,18 @@ public class UIManager : MonoBehaviour
     public GameObject mainMenuPanel;
     public GameObject playerUIPanel;
     public GameObject endGamePanel;
+    public GameObject levelChooserPanel; // NEW
+
+    [Header("Level Chooser Scenes")] // NEW
+    public string beginnerSceneName = "BeginnerLevel";
+    public string advancedSceneName = "AdvanceLevel";
+    public string expertSceneName = "ExpertLevel";
+
+    [Header("Level Chooser Buttons")] // NEW
+    public Button beginnerButton;
+    public Button advancedButton;
+    public Button expertButton;
+    public Button backButton;
 
     [Header("Main Menu (Beginner scene only)")]
     public Button playButton;
@@ -76,7 +88,6 @@ public class UIManager : MonoBehaviour
     private void OnEnable()
     {
         _controls.Enable();
-        // Uses the "Show" action already in your PlayerControls asset
         _controls.Player.Show.performed += OnToggleControls;
     }
 
@@ -88,9 +99,17 @@ public class UIManager : MonoBehaviour
 
     private void Start()
     {
-        // Wire buttons
-        playButton?.onClick.AddListener(() => GameManager.Instance?.StartGame());
+        // Wire main menu buttons (Changed playButton listener to open Level Chooser)
+        playButton?.onClick.AddListener(() => ShowLevelChooser());
         quitButtonMain?.onClick.AddListener(() => GameManager.Instance?.QuitGame());
+
+        // Wire Level Chooser buttons
+        beginnerButton?.onClick.AddListener(() => LoadBeginner());
+        advancedButton?.onClick.AddListener(() => LoadAdvanced());
+        expertButton?.onClick.AddListener(() => LoadExpert());
+        backButton?.onClick.AddListener(() => HideLevelChooser());
+
+        // Wire generic game UI
         restartButton?.onClick.AddListener(() => GameManager.Instance?.RestartGame());
         mainMenuButtonEnd?.onClick.AddListener(() => GameManager.Instance?.ReturnToMainMenu());
         quitButtonEnd?.onClick.AddListener(() => GameManager.Instance?.QuitGame());
@@ -108,7 +127,6 @@ public class UIManager : MonoBehaviour
 
         ResetTextValues();
 
-        // Controls panel starts hidden
         if (controlsPanel != null) controlsPanel.SetActive(false);
     }
 
@@ -125,15 +143,12 @@ public class UIManager : MonoBehaviour
     }
 
     // -----------------------------------------------------------------------
-    // Controls panel toggle — bound to Player.Show action
+    // Controls panel toggle
     // -----------------------------------------------------------------------
 
     private void OnToggleControls(InputAction.CallbackContext ctx)
     {
-        // Only works during gameplay
         if (GameManager.Instance == null || !GameManager.Instance.IsRunning()) return;
-
-        // Don't open while dialogue is open
         if (IsDialogueVisible) return;
 
         if (_controlsVisible)
@@ -156,7 +171,6 @@ public class UIManager : MonoBehaviour
         controlsPanel.SetActive(false);
         _controlsVisible = false;
 
-        // Only resume if dialogue is also not open
         if (!IsDialogueVisible)
             Time.timeScale = 1f;
     }
@@ -164,6 +178,35 @@ public class UIManager : MonoBehaviour
     // -----------------------------------------------------------------------
     // Screen control
     // -----------------------------------------------------------------------
+
+    public void ShowLevelChooser()
+    {
+        HideAllPanels();
+        if (levelChooserPanel != null) levelChooserPanel.SetActive(true);
+    }
+
+    public void HideLevelChooser()
+    {
+        ShowMainMenu();
+    }
+
+    public void LoadBeginner()
+    {
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(beginnerSceneName);
+    }
+
+    public void LoadAdvanced()
+    {
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(advancedSceneName);
+    }
+
+    public void LoadExpert()
+    {
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(expertSceneName);
+    }
 
     public void ShowMainMenu()
     {
@@ -205,8 +248,8 @@ public class UIManager : MonoBehaviour
         if (playerUIPanel != null) playerUIPanel.SetActive(false);
         if (endGamePanel != null) endGamePanel.SetActive(false);
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
+        if (levelChooserPanel != null) levelChooserPanel.SetActive(false); // New inclusion
 
-        // Always close controls and resume time when switching screens
         if (controlsPanel != null) controlsPanel.SetActive(false);
         _controlsVisible = false;
         Time.timeScale = 1f;
@@ -295,7 +338,6 @@ public class UIManager : MonoBehaviour
     {
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
 
-        // Only resume time if controls panel is also closed
         if (!_controlsVisible)
             Time.timeScale = 1f;
     }

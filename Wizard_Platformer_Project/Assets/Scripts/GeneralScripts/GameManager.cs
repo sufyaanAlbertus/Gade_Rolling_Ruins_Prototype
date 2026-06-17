@@ -163,6 +163,16 @@ public class GameManager : MonoBehaviour
     // Game flow
     // -----------------------------------------------------------------------
 
+    public void LoadLevel(string sceneName)
+    {
+        ResetGameState();
+        isGameOver = false;
+        isGameRunning = true;
+        isRespawning = false;
+
+        SceneManager.LoadScene(sceneName);
+    }
+
     public void StartGame()
     {
         ResetGameState();
@@ -202,9 +212,9 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene(mainMenuScene);
     }
 
-    // -----------------------------------------------------------------------
+    // ---------------------------------------
     // Spawn
-    // -----------------------------------------------------------------------
+    // ---------------------------------------
 
     private void SpawnPlayerAtStart()
     {

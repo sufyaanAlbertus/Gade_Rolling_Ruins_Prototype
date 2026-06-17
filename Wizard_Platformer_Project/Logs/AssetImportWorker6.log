@@ -1,0 +1,1948 @@
+Using pre-set license
+Built from '6000.0/release' branch; Version is '6000.0.44f1 (101c91f3a8fb) revision 1055889'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit CoreSingleLanguage' Language: 'en' Physical Memory: 16085 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.44f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker6
+-projectPath
+C:/Users/secha/OneDrive/Documents/GitHub/Gade_Rolling_Ruins_Prototype/Wizard_Platformer_Project
+-logFile
+Logs/AssetImportWorker6.log
+-srvPort
+58412
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: C:/Users/secha/OneDrive/Documents/GitHub/Gade_Rolling_Ruins_Prototype/Wizard_Platformer_Project
+C:/Users/secha/OneDrive/Documents/GitHub/Gade_Rolling_Ruins_Prototype/Wizard_Platformer_Project
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [14644]  Target information:
+
+Player connection [14644]  * "[IP] 192.168.0.117 [Port] 0 [Flags] 2 [Guid] 2537439760 [EditorId] 2537439760 [Version] 1048832 [Id] WindowsEditor(7,MSI) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14644] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14644] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 18.72 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.44f1 (101c91f3a8fb)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/secha/OneDrive/Documents/GitHub/Gade_Rolling_Ruins_Prototype/Wizard_Platformer_Project/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 2050 (ID=0x25ad)
+    Vendor:   NVIDIA
+    VRAM:     3965 MB
+    Driver:   32.0.15.8129
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56352
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.44f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.015312 seconds.
+- Loaded All Assemblies, in  0.727 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 515 ms
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.106 seconds
+Domain Reload Profiling: 1829ms
+	BeginReloadAssembly (261ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (56ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (90ms)
+	LoadAllAssembliesAndSetupDomain (301ms)
+		LoadAssemblies (260ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (294ms)
+			TypeCache.Refresh (291ms)
+				TypeCache.ScanAssembly (265ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (1106ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (1041ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (694ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (75ms)
+			ProcessInitializeOnLoadAttributes (176ms)
+			ProcessInitializeOnLoadMethodAttributes (91ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.206 seconds
+Refreshing native plugins compatible for Editor in 4.96 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 4.56 ms, found 4 plugins.
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.861 seconds
+Domain Reload Profiling: 2058ms
+	BeginReloadAssembly (244ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (17ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (43ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (842ms)
+		LoadAssemblies (621ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (353ms)
+			TypeCache.Refresh (283ms)
+				TypeCache.ScanAssembly (255ms)
+			BuildScriptInfoCaches (57ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (861ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (687ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (125ms)
+			ProcessInitializeOnLoadAttributes (491ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 5.37 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4225 unused Assets / (1.0 MB). Loaded Objects now: 4721.
+Memory consumption went from 94.4 MB to 93.5 MB.
+Total: 7.412100 ms (FindLiveObjects: 1.152700 ms CreateObjectMapping: 0.692000 ms MarkObjects: 4.327400 ms  DeleteObjects: 1.238600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 161656.272723 seconds.
+  path: Assets/World/Models/FBX format/block-grass-overhang-low-narrow.fbx
+  artifactKey: Guid(f46807feecd22534380cba788355e130) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-overhang-low-narrow.fbx using Guid(f46807feecd22534380cba788355e130) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '18045bf29d721994249f95168d92df5f') in 0.2156432 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/FBX format/block-grass-overhang-narrow.fbx
+  artifactKey: Guid(f38679df9f8ede043871c5506762ff23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-overhang-narrow.fbx using Guid(f38679df9f8ede043871c5506762ff23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f72059870e5b4b20d3ca45843a989853') in 0.0345745 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/World/Models/FBX format/block-grass-overhang-low-hexagon.fbx
+  artifactKey: Guid(b7301030e7f24d14394373f2a2a16738) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-overhang-low-hexagon.fbx using Guid(b7301030e7f24d14394373f2a2a16738) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '897c0b098b150784ff2ddc15e5c16a5c') in 0.0388701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/World/Models/FBX format/block-grass-large.fbx
+  artifactKey: Guid(65f5017ddd200044bbd3dedb079765b3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-large.fbx using Guid(65f5017ddd200044bbd3dedb079765b3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fb2ec2ddbddac43e41e1413c35733003') in 0.0458893 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/World/Models/FBX format/block-grass-large-slope.fbx
+  artifactKey: Guid(568bdaa00dd5a754ab4a7b546a8286b8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-large-slope.fbx using Guid(568bdaa00dd5a754ab4a7b546a8286b8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ff3a9ab9fda9c2cf181317d1528c67f3') in 0.0395413 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000854 seconds.
+  path: Assets/World/Models/FBX format/block-grass-overhang-large-slope-narrow.fbx
+  artifactKey: Guid(9a86eaf39186da04c887e007fcdae965) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-overhang-large-slope-narrow.fbx using Guid(9a86eaf39186da04c887e007fcdae965) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b6cf1dd674dbc91dd753c7595a2a06d1') in 0.0514383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002808 seconds.
+  path: Assets/World/Models/FBX format/block-grass-narrow.fbx
+  artifactKey: Guid(cf15696d614f8034a8a61e68f575fb45) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-narrow.fbx using Guid(cf15696d614f8034a8a61e68f575fb45) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '281573df1d2c28938a346b256d49f2c4') in 0.0564274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/World/Models/FBX format/block-grass-low-long.fbx
+  artifactKey: Guid(ab1516fc5a091004f803b9fffc415201) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-low-long.fbx using Guid(ab1516fc5a091004f803b9fffc415201) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bae58452a59e8f4b6704aaa7d6560635') in 0.0467279 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/World/Models/FBX format/block-snow-corner-low.fbx
+  artifactKey: Guid(1d9f9ac6f3097b5439b3242aa5c552f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-corner-low.fbx using Guid(1d9f9ac6f3097b5439b3242aa5c552f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d2285606537311e28bfcca6e50572f1') in 0.0454538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000954 seconds.
+  path: Assets/World/Models/FBX format/block-snow-large-tall.fbx
+  artifactKey: Guid(b0d3df3e92e377a4986d7db692b1b8c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-large-tall.fbx using Guid(b0d3df3e92e377a4986d7db692b1b8c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '61e94bd67f4e2386e878c8c1788b7a8d') in 0.0424284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/World/Models/FBX format/block-snow-low-hexagon.fbx
+  artifactKey: Guid(8a2a6aa5ece536943921b65d324cffeb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-low-hexagon.fbx using Guid(8a2a6aa5ece536943921b65d324cffeb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f632b71d5a5e439548468b41473f9ead') in 0.0455009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/World/Models/FBX format/block-snow-large.fbx
+  artifactKey: Guid(9c58661a33dcf8749a1edce919fc02d4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-large.fbx using Guid(9c58661a33dcf8749a1edce919fc02d4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '920ab7a709b20f559f66b6aa446b7f16') in 0.0368647 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/World/Models/FBX format/block-snow-large-slope-steep-narrow.fbx
+  artifactKey: Guid(95807777ee91d5b4fad1d5b6d55effb8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-large-slope-steep-narrow.fbx using Guid(95807777ee91d5b4fad1d5b6d55effb8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd40757f795d34114f17c5d2ba2c33ad') in 0.0378997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/World/Models/FBX format/block-snow-curve-low.fbx
+  artifactKey: Guid(b1998f01ccd276846a97b9c64931d50b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-curve-low.fbx using Guid(b1998f01ccd276846a97b9c64931d50b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a9f71e3f04a6b6b0eb22ac85ac96181f') in 0.0460296 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-large-slope-steep-narrow.fbx
+  artifactKey: Guid(1dda6858506974e4ea96aa34dd8c92a0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-large-slope-steep-narrow.fbx using Guid(1dda6858506974e4ea96aa34dd8c92a0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1162a9321831f641932d8f2d95e3391c') in 0.04724 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/FBX format/block-moving.fbx
+  artifactKey: Guid(a00dd05d19c1e0a4186ddf111b0c8787) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-moving.fbx using Guid(a00dd05d19c1e0a4186ddf111b0c8787) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e95a500b375e63d279a971686470513') in 0.0465079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-edge.fbx
+  artifactKey: Guid(a0e81d269b0f3304ebb4fc00a57e4fdc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-edge.fbx using Guid(a0e81d269b0f3304ebb4fc00a57e4fdc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8c7fb036c9caba4190ec6b4146bed82f') in 0.0462576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/FBX format/block-snow-curve-half.fbx
+  artifactKey: Guid(86b6a2ca37fe5104098b20915b255571) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-curve-half.fbx using Guid(86b6a2ca37fe5104098b20915b255571) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bad8112df8e92dd95ca0106c8e96d563') in 0.0434891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-large-slope-steep.fbx
+  artifactKey: Guid(4ac16b47711fefe4e94eacd1ea0c10c7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-large-slope-steep.fbx using Guid(4ac16b47711fefe4e94eacd1ea0c10c7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c20717b665ae86394542a4d2d8a162b8') in 0.0348728 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/FBX format/barrel.fbx
+  artifactKey: Guid(d47c9829ff5c94447ae2c74baed57cb2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/barrel.fbx using Guid(d47c9829ff5c94447ae2c74baed57cb2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '64bf59ae5153fa362b047df0d11188e3') in 0.0300461 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/World/Models/FBX format/block-moving-blue.fbx
+  artifactKey: Guid(6597552fb1d76244eb663334add34c29) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-moving-blue.fbx using Guid(6597552fb1d76244eb663334add34c29) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1ca3405f47ba0ab785138d880e83358') in 0.0312396 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/FBX format/block-grass-overhang-large-slope-steep-narrow.fbx
+  artifactKey: Guid(222d51d5696e48a448c50b9bbdfd48a5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-grass-overhang-large-slope-steep-narrow.fbx using Guid(222d51d5696e48a448c50b9bbdfd48a5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6be9c3970e7fed5a7df05765a4d28285') in 0.037155 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.001948 seconds.
+  path: Assets/Scripts/GeneralScripts/UIManager.cs
+  artifactKey: Guid(b72cbb307cc98e74aa79a0633c66ece2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/GeneralScripts/UIManager.cs using Guid(b72cbb307cc98e74aa79a0633c66ece2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '695dfca557804148fc80cf865edf5dbf') in 0.0148905 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/Prefabs/UI/Sechaba UI/Heart_Icon.jpg
+  artifactKey: Guid(c289ad1fb6192604da1c5cdf433899c6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/UI/Sechaba UI/Heart_Icon.jpg using Guid(c289ad1fb6192604da1c5cdf433899c6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '81dd017c5f4a949fd7b0fbe56b79194a') in 0.0863 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/World/Models/FBX format/fence-low-straight.fbx
+  artifactKey: Guid(8363d23c798c98e4b8f869e1c54b0171) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/fence-low-straight.fbx using Guid(8363d23c798c98e4b8f869e1c54b0171) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7fffd310357f5e0c2a60fc569522fbfa') in 0.0431506 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-large.fbx
+  artifactKey: Guid(367ce8aa8da605f459aefe31bc0cf81e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-large.fbx using Guid(367ce8aa8da605f459aefe31bc0cf81e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebea7638740c0ea77c61717ac0c174c1') in 0.0362277 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/World/Models/FBX format/crate-strong.fbx
+  artifactKey: Guid(289dbf87b873d7c41a3f118d413180d0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/crate-strong.fbx using Guid(289dbf87b873d7c41a3f118d413180d0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6a9248dd5fb82f684a4ec63a5cfe7e59') in 0.0496467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/FBX format/character-oozi.fbx
+  artifactKey: Guid(7a7d88ec954bb864c81f68aea17caa5e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/character-oozi.fbx using Guid(7a7d88ec954bb864c81f68aea17caa5e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '37555041dc6828faedf7cb24d7d17b53') in 0.0748263 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-low.fbx
+  artifactKey: Guid(3a6dc70f55c2f8b4aa663ca1b933e71f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-low.fbx using Guid(3a6dc70f55c2f8b4aa663ca1b933e71f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eb5c49dfd3a48d0ffa95a3c798900123') in 0.0392336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/FBX format/fence-low-broken.fbx
+  artifactKey: Guid(f6076969fb2ae95479dc4a4a58986171) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/fence-low-broken.fbx using Guid(f6076969fb2ae95479dc4a4a58986171) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cc0f70e49665b272c674bbd3fbe77e97') in 0.0412926 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/FBX format/door-rotate.fbx
+  artifactKey: Guid(6ffab168a2a68a741800998a920a2bcb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/door-rotate.fbx using Guid(6ffab168a2a68a741800998a920a2bcb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c2438d7f99e62174f53524b8409b859d') in 0.041978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-large-tall.fbx
+  artifactKey: Guid(090819e0bd2ef65459a9d0a204817f26) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-large-tall.fbx using Guid(090819e0bd2ef65459a9d0a204817f26) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f21d3bc8ead7faa4880ae70b1b1a5616') in 0.0304669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/FBX format/crate-item-strong.fbx
+  artifactKey: Guid(3c83aafde852d5c4eb477c8e53b3a714) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/crate-item-strong.fbx using Guid(3c83aafde852d5c4eb477c8e53b3a714) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e3bbe4f65d7785afe37e59f79bb2a185') in 0.039365 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/FBX format/fence-low-corner-curved.fbx
+  artifactKey: Guid(22f0a4c07c8ee0e46aa2b5d630a70e37) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/fence-low-corner-curved.fbx using Guid(22f0a4c07c8ee0e46aa2b5d630a70e37) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'de970eafef83fd054d4d184b7a3870bb') in 0.0254268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/FBX format/block-snow-overhang-large-slope.fbx
+  artifactKey: Guid(14207c0bc7c433c46a20101f7ea7ef69) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-overhang-large-slope.fbx using Guid(14207c0bc7c433c46a20101f7ea7ef69) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b1361d07aaa015fc5268f17ef8aac1d9') in 0.0317278 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/FBX format/fence-corner-curved.fbx
+  artifactKey: Guid(276545f014cd6cb469168358d6893b9c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/fence-corner-curved.fbx using Guid(276545f014cd6cb469168358d6893b9c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eba782aa4a0118fab32338755e7ffcfe') in 0.0338273 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/FBX format/fence-broken.fbx
+  artifactKey: Guid(c27d0b580065982418ad0a4ca1af6b0b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/fence-broken.fbx using Guid(c27d0b580065982418ad0a4ca1af6b0b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e544574c9d7ed04ed004fbbf3cbcf22') in 0.0358983 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Scripts/EnemyScripts/StationaryEnemy.cs
+  artifactKey: Guid(505aa69db3de0ae4d9ce7991ac31f852) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scripts/EnemyScripts/StationaryEnemy.cs using Guid(505aa69db3de0ae4d9ce7991ac31f852) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9475b6a77246a7fca0283bb0b963efa') in 0.0139121 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/platform-fortified.fbx
+  artifactKey: Guid(4dcb5fef1e18a744eb93eaea2bdd52be) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/platform-fortified.fbx using Guid(4dcb5fef1e18a744eb93eaea2bdd52be) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '56cf2ebc8abc4bc771e41249136b6120') in 0.0337941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/World/Models/FBX format/sign.fbx
+  artifactKey: Guid(4dd6f36a34544ca4d84720ea368f01c4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/sign.fbx using Guid(4dd6f36a34544ca4d84720ea368f01c4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ea0a8a96d4244013379d12e9777000b2') in 0.0269155 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/World/Models/GLB format/block-grass-curve.glb
+  artifactKey: Guid(eb005babe73eda842ba0be01b2bac524) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-curve.glb using Guid(eb005babe73eda842ba0be01b2bac524) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e0d96a3298ae9b6509193102a0beb70') in 0.0154739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/World/Models/FBX format/stones.fbx
+  artifactKey: Guid(57e40dfeae865704d9877da9f9243c8c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/stones.fbx using Guid(57e40dfeae865704d9877da9f9243c8c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d0a790e172b31477c5704b99da5d99a') in 0.0275422 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/FBX format/mushrooms.fbx
+  artifactKey: Guid(5bf9457ec6d638a409ec35345c459c4c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/mushrooms.fbx using Guid(5bf9457ec6d638a409ec35345c459c4c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '52ec5da05b3bc0acb4cb93cf1301d3c5') in 0.0243048 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/FBX format/lever.fbx
+  artifactKey: Guid(267b7edc9e4df0e46bffc1149c6c2759) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/lever.fbx using Guid(267b7edc9e4df0e46bffc1149c6c2759) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '90f38459eea51e0dc9d0f2a71b6d622a') in 0.0360355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/World/Models/FBX format/key.fbx
+  artifactKey: Guid(93e8c9181fc8f3145843764dc80f6a25) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/key.fbx using Guid(93e8c9181fc8f3145843764dc80f6a25) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b557a447cf34572f0f941912c4472b8e') in 0.0271812 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/World/Models/GLB format/block-grass-corner-overhang-low.glb
+  artifactKey: Guid(f5bcae93f3fb6284d84e42ff6f10a397) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-corner-overhang-low.glb using Guid(f5bcae93f3fb6284d84e42ff6f10a397) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '447326c3c4bce772fa8f17c49b2484ae') in 0.015131 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/World/Models/FBX format/heart.fbx
+  artifactKey: Guid(876d671b4e763b54ab15061fb465dc23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/heart.fbx using Guid(876d671b4e763b54ab15061fb465dc23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3481563819b7a47e854daee5ed08ce53') in 0.0273617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/FBX format/star.fbx
+  artifactKey: Guid(8722766852d8ac94aad2fff7b6aab8b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/star.fbx using Guid(8722766852d8ac94aad2fff7b6aab8b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '20ade94d12fcdb2f400e0ffd2d10a2ba') in 0.0270342 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/FBX format/ladder-long.fbx
+  artifactKey: Guid(4be920b90c448bb40b204aceafbad4b7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/ladder-long.fbx using Guid(4be920b90c448bb40b204aceafbad4b7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bdfb892958d317780a10a62a500b9ae7') in 0.038186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/FBX format/spike-block.fbx
+  artifactKey: Guid(4cb8db082b3d67f4cb3a46a074fd03e6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/spike-block.fbx using Guid(4cb8db082b3d67f4cb3a46a074fd03e6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd8b6b1a36d3de9b5f8a1c2281d656f9a') in 0.0314134 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/FBX format/tree-pine-snow-small.fbx
+  artifactKey: Guid(6633257ca999f0840bf2551aa5aec4fc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/tree-pine-snow-small.fbx using Guid(6633257ca999f0840bf2551aa5aec4fc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd8494c1f686c2dfe3ec495aef7378684') in 0.0373529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/FBX format/trap-spikes.fbx
+  artifactKey: Guid(f2241c7bc7f3d0f46b70b69be6f62f24) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/trap-spikes.fbx using Guid(f2241c7bc7f3d0f46b70b69be6f62f24) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4476e5f4fa932c6896c3f8f1c77d1307') in 0.0337139 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/FBX format/hedge.fbx
+  artifactKey: Guid(2d4bc9e613de6674a9f630f16534eb1c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/hedge.fbx using Guid(2d4bc9e613de6674a9f630f16534eb1c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e8171719d016c1003e1e5fbed9a63ea') in 0.0367464 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/World/Models/FBX format/arrows.fbx
+  artifactKey: Guid(699453ee22f947b4280b5af8511a98e7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/arrows.fbx using Guid(699453ee22f947b4280b5af8511a98e7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6cb8cf04f4f18e13be0e2c7c9d291699') in 0.0295369 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/block-snow-long.fbx
+  artifactKey: Guid(1f18b609123028149a72f6d4b4ff11ff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/block-snow-long.fbx using Guid(1f18b609123028149a72f6d4b4ff11ff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fc1e23ea71c35524f7f10d9818b53c4a') in 0.0357751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000311 seconds.
+  path: Assets/Prefabs/Npcs/character-oozi.fbx
+  artifactKey: Guid(d65c5aae1c1e3b246a97cb9fe2352eab) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Npcs/character-oozi.fbx using Guid(d65c5aae1c1e3b246a97cb9fe2352eab) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f1da45bc3f6a36c68becc2e74ed3e69d') in 0.068266 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/World/Models/GLB format/block-grass-overhang-low-large.glb
+  artifactKey: Guid(d6b6d38e5585c4647b99d7893cc5e1bb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-overhang-low-large.glb using Guid(d6b6d38e5585c4647b99d7893cc5e1bb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3e83fb2c3257d3765c877f6c671dce22') in 0.0159668 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000070 seconds.
+  path: Assets/World/Models/GLB format/block-grass-overhang-large.glb
+  artifactKey: Guid(bf8eb5b0a5652754cbd5aecefdc1400c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-overhang-large.glb using Guid(bf8eb5b0a5652754cbd5aecefdc1400c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8a8fea2b439a5856572d89af0b870f01') in 0.0150321 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/World/Models/GLB format/block-grass-overhang-low-long.glb
+  artifactKey: Guid(a8dd48dc5b752a54fabd01006c66dd75) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-overhang-low-long.glb using Guid(a8dd48dc5b752a54fabd01006c66dd75) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f91042f320bbc8f281690fa21cc6bdab') in 0.0145718 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/World/Models/GLB format/block-snow-curve-low.glb
+  artifactKey: Guid(3d5700b7a149bd24892e7b8abc25b113) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-curve-low.glb using Guid(3d5700b7a149bd24892e7b8abc25b113) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '631df424f9b0a6e0ba0d3f9dd2236f4c') in 0.0166008 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/World/Models/GLB format/block-grass-large.glb
+  artifactKey: Guid(437389953ee30fa4cac5193ea9f2f68e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-large.glb using Guid(437389953ee30fa4cac5193ea9f2f68e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2f3145d9d88c1e35e17118b3cbe2a4c') in 0.0158155 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/World/Models/GLB format/block-snow-large-slope.glb
+  artifactKey: Guid(8e28555cc4bdd144ca65a8e4a9365af8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-large-slope.glb using Guid(8e28555cc4bdd144ca65a8e4a9365af8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '088d9be3c61e6321bd09a63904d5e103') in 0.0143547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000910 seconds.
+  path: Assets/World/Models/GLB format/block-grass-overhang-narrow.glb
+  artifactKey: Guid(74e68cb722fb1734c9eeac89ad660370) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-overhang-narrow.glb using Guid(74e68cb722fb1734c9eeac89ad660370) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8950b6d9128c35c6ffc8e5c9dde7046e') in 0.0168992 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000135 seconds.
+  path: Assets/World/Models/GLB format/block-moving-large.glb
+  artifactKey: Guid(d9be692a0925d174aa4dddde2159e0d9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-moving-large.glb using Guid(d9be692a0925d174aa4dddde2159e0d9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '19825333905e56b63f542ee4c677b55e') in 0.0152975 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/World/Models/GLB format/block-grass-large-slope-steep.glb
+  artifactKey: Guid(f57323f31b396fd4db4c083b07a5e8c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-large-slope-steep.glb using Guid(f57323f31b396fd4db4c083b07a5e8c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6584c3cdb1fcd183df7c8859ddb1d61f') in 0.0346178 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/World/Models/GLB format/block-snow-low-large.glb
+  artifactKey: Guid(10e0bc47403c9c54e8c10bc5b988223e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-low-large.glb using Guid(10e0bc47403c9c54e8c10bc5b988223e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be890477375d5c13ffe9a5546ab7c1a7') in 0.0195952 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/World/Models/GLB format/block-snow-curve.glb
+  artifactKey: Guid(31fb014513cdc274a9a0a529a4b0de14) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-curve.glb using Guid(31fb014513cdc274a9a0a529a4b0de14) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '634a52077ea4ef7cea254acaf1be1ff4') in 0.0241618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000229 seconds.
+  path: Assets/World/Models/GLB format/block-snow-corner-overhang.glb
+  artifactKey: Guid(eea39597cc0e91f4a9361bd33d1f2ec4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-corner-overhang.glb using Guid(eea39597cc0e91f4a9361bd33d1f2ec4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f0b61d7b558cc662a68ba71d7b0b7a13') in 0.0172305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000057 seconds.
+  path: Assets/World/Models/GLB format/block-grass-large-tall.glb
+  artifactKey: Guid(7bf35aa8b93d8da4e94382c4a8029c14) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-large-tall.glb using Guid(7bf35aa8b93d8da4e94382c4a8029c14) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a511e08d7ab9263d41cb1839450a2582') in 0.0188525 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/World/Models/GLB format/block-moving-blue.glb
+  artifactKey: Guid(36d6e26d9b280084eb1574a84bd79c2e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-moving-blue.glb using Guid(36d6e26d9b280084eb1574a84bd79c2e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e0697c7feaae23ce6045c07c3dae00c') in 0.0161427 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000078 seconds.
+  path: Assets/World/Models/GLB format/block-grass-large-slope.glb
+  artifactKey: Guid(3547a25947aaf5645ab05cb13701a422) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-large-slope.glb using Guid(3547a25947aaf5645ab05cb13701a422) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b97f2ddc54e71bb1f9f877bcdee60142') in 0.0181962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/World/Models/GLB format/block-grass-overhang-long.glb
+  artifactKey: Guid(2887576d8d3bb3748a5035b706ddc541) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-grass-overhang-long.glb using Guid(2887576d8d3bb3748a5035b706ddc541) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2a5a8a1b741d6569fc4193023f2f598c') in 0.0286902 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/World/Models/GLB format/block-snow-corner-low.glb
+  artifactKey: Guid(38fc8b01008aa56408d4710e9dbf133a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-corner-low.glb using Guid(38fc8b01008aa56408d4710e9dbf133a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b9d0d66bdda54fbf414a11c95adca123') in 0.0158157 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/World/Models/GLB format/block-snow-corner-overhang-low.glb
+  artifactKey: Guid(fca923ec16c44b046b62790fb84d50e2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-corner-overhang-low.glb using Guid(fca923ec16c44b046b62790fb84d50e2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ae298dd501e59969c55fe1b459b28e03') in 0.0149244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000072 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/block-snow-curve-low.fbx
+  artifactKey: Guid(23b4f8268ea79b04c980c9d9f66c96d3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/block-snow-curve-low.fbx using Guid(23b4f8268ea79b04c980c9d9f66c96d3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17e47c6388861d7cd9d302310369cd78') in 0.0359669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/spike-block-wide.fbx
+  artifactKey: Guid(a6f32554d7319a241aa3afef21a48fa1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/spike-block-wide.fbx using Guid(a6f32554d7319a241aa3afef21a48fa1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ac3fa65f7ce29cc3799d9261e6ec1223') in 0.0375716 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/block-grass-overhang-low-large.fbx
+  artifactKey: Guid(814c17c59565a4a4c9713aa5e5cf4807) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/block-grass-overhang-low-large.fbx using Guid(814c17c59565a4a4c9713aa5e5cf4807) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '558059a19dd065bd90fccfc8cdbc7230') in 0.0291917 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Prefabs/UI/btn_main_menu (1).png
+  artifactKey: Guid(44c7bb1f13e0cc04389e3a783297e9fe) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/UI/btn_main_menu (1).png using Guid(44c7bb1f13e0cc04389e3a783297e9fe) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cfe880780911eafb9e2894e225b1269d') in 0.0293175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/block-grass-low.fbx
+  artifactKey: Guid(4800c16a6c4a2b74c8ee84c43c4e9040) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/block-grass-low.fbx using Guid(4800c16a6c4a2b74c8ee84c43c4e9040) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2aebd974ad467e74d7301f0909c6e870') in 0.0357038 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/GLB format/block-snow.glb
+  artifactKey: Guid(5b178aa3d91e8464298806c3677ca99a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow.glb using Guid(5b178aa3d91e8464298806c3677ca99a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fcfd5b9c525786cbb7352164fd57b5bf') in 0.0145512 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/World/Models/GLB format/fence-low-corner-curved.glb
+  artifactKey: Guid(51d1635edf52d3a47b3a3a777d95ca71) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/fence-low-corner-curved.glb using Guid(51d1635edf52d3a47b3a3a777d95ca71) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a2dc7d4a439a2f156d8f9080d20f922d') in 0.0187582 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/GLB format/door-rotate-large.glb
+  artifactKey: Guid(fa9bc6d32c3fe444d94a92f2b2940805) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/door-rotate-large.glb using Guid(fa9bc6d32c3fe444d94a92f2b2940805) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '12251ecb2f4913c48de763513907697c') in 0.0134244 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/World/Models/GLB format/pipe.glb
+  artifactKey: Guid(db50674772f28514089d4ecf8b60bedd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/pipe.glb using Guid(db50674772f28514089d4ecf8b60bedd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2ae48ced21adfb28e81c55681dea1c6e') in 0.0148274 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000101 seconds.
+  path: Assets/World/Models/GLB format/plant.glb
+  artifactKey: Guid(c2dc7de681587a54ea6095974af1e380) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/plant.glb using Guid(c2dc7de681587a54ea6095974af1e380) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4a8564025c15e6eebe3489efc74ec155') in 0.0144164 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000099 seconds.
+  path: Assets/World/Models/GLB format/ladder-long.glb
+  artifactKey: Guid(76fdf20620ed03c4788c05133afd5da6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/ladder-long.glb using Guid(76fdf20620ed03c4788c05133afd5da6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7243390ba8c6c96137d4d8d957227e03') in 0.0156056 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000144 seconds.
+  path: Assets/World/Models/GLB format/fence-rope.glb
+  artifactKey: Guid(02b8c7283516b6642b3043d27ee456c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/fence-rope.glb using Guid(02b8c7283516b6642b3043d27ee456c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c519e229bb991cc037628d2ea4829743') in 0.0137991 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-large-slope-steep-narrow.glb
+  artifactKey: Guid(5e56c0dda72b98d438af9e4b4bb30c91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-large-slope-steep-narrow.glb using Guid(5e56c0dda72b98d438af9e4b4bb30c91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c025838f60bc773ecf883cc1b5ef2936') in 0.0144552 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-large.glb
+  artifactKey: Guid(258be828dfd2ec147bbfa8fcb56adbe7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-large.glb using Guid(258be828dfd2ec147bbfa8fcb56adbe7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '203d68264bb069ab82b9ed4cba52fff2') in 0.0145738 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000148 seconds.
+  path: Assets/World/Models/GLB format/brick.glb
+  artifactKey: Guid(27a67da5e69d5c449b12b9aa3829e718) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/brick.glb using Guid(27a67da5e69d5c449b12b9aa3829e718) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7fe8d8171dc8a41b593b88f1b23a1475') in 0.0159336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000074 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-low.glb
+  artifactKey: Guid(14e184d4c6311da4fb4bbd3014f21813) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-low.glb using Guid(14e184d4c6311da4fb4bbd3014f21813) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c572bdc6c57418953d662826dd0c005d') in 0.0155191 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000204 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-long.glb
+  artifactKey: Guid(ca541cd392b723440a7705bfc19f2b06) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-long.glb using Guid(ca541cd392b723440a7705bfc19f2b06) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aedaa0b39a6a8c535ac5c9556b8b3af5') in 0.0167595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-narrow.glb
+  artifactKey: Guid(fb0804e1cfac7e243b00273546759635) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-narrow.glb using Guid(fb0804e1cfac7e243b00273546759635) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0e69db0a8aa74f2cee82c4d28e44df08') in 0.0144084 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/GLB format/fence-corner-curved.glb
+  artifactKey: Guid(5d832b276e130e84288a5fa73aff355e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/fence-corner-curved.glb using Guid(5d832b276e130e84288a5fa73aff355e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b894ff1e77bd580d315b4a1938763349') in 0.0158216 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/World/Models/GLB format/fence-straight.glb
+  artifactKey: Guid(abe9df1ac3616f745a0b01d7e36fe6f2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/fence-straight.glb using Guid(abe9df1ac3616f745a0b01d7e36fe6f2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cacffc5b55c5205456524f262f4644fb') in 0.0148438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/World/Models/GLB format/button-square.glb
+  artifactKey: Guid(f000fb10bc65cb8449adf1bd1f9941c2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/button-square.glb using Guid(f000fb10bc65cb8449adf1bd1f9941c2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f16f561061f87ca2dfe64f4c11d645ab') in 0.0138343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/World/Models/GLB format/crate-item.glb
+  artifactKey: Guid(af8ad42c1fc131a40b52879e54304fec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/crate-item.glb using Guid(af8ad42c1fc131a40b52879e54304fec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '942d47d9d4016cf20263e22131098cbe') in 0.0133496 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000103 seconds.
+  path: Assets/World/Models/GLB format/block-snow-narrow.glb
+  artifactKey: Guid(aebe710fe32ec0b47993594a9ce6cfde) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-narrow.glb using Guid(aebe710fe32ec0b47993594a9ce6cfde) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '659bf93e8469f7dc62aec3f862475dd4') in 0.0155877 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-low-long.glb
+  artifactKey: Guid(86e29a76311ddee41964ba4fd99b3bbb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-low-long.glb using Guid(86e29a76311ddee41964ba4fd99b3bbb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ba3d697265200dfe46c8ff34554e7d6f') in 0.0152596 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-large-slope-narrow.glb
+  artifactKey: Guid(07d197f0bba8f6a4cb28ff14b192eca6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-large-slope-narrow.glb using Guid(07d197f0bba8f6a4cb28ff14b192eca6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cbe7c2dbc47129e17667f5e0f8e18530') in 0.0141356 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/World/Models/GLB format/block-snow-overhang-corner.glb
+  artifactKey: Guid(ee6738fcc3d178b469fe7385125bb142) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-overhang-corner.glb using Guid(ee6738fcc3d178b469fe7385125bb142) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01106db0327bbf7166d85cbd879e662b') in 0.015352 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/World/Models/GLB format/block-snow-low.glb
+  artifactKey: Guid(d964d0c1d7eb41c49bbc23551c4af87c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/block-snow-low.glb using Guid(d964d0c1d7eb41c49bbc23551c4af87c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '693a3e71e6223eee4e85544853973fbd') in 0.014814 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/flowers-tall.fbx
+  artifactKey: Guid(626d21c1e71045a4f98cc2da0487f99b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/flowers-tall.fbx using Guid(626d21c1e71045a4f98cc2da0487f99b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e510213032807a966350a4587447577c') in 0.0301779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/block-snow-overhang-large-slope-narrow.fbx
+  artifactKey: Guid(e2ab51835e93c914ca35c8bb9bffd054) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/block-snow-overhang-large-slope-narrow.fbx using Guid(e2ab51835e93c914ca35c8bb9bffd054) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bf3f07a86f4f8197406012a4d8bf9fb7') in 0.0358386 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/fence-low-broken.fbx
+  artifactKey: Guid(95eeebacdd989de429ab0082ff51f1b0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/fence-low-broken.fbx using Guid(95eeebacdd989de429ab0082ff51f1b0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6d979181ad6ae0414e04b5ab2d9600ea') in 0.0395093 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/fence-low-straight.fbx
+  artifactKey: Guid(809f0e479e908154693071477e8d5f53) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/fence-low-straight.fbx using Guid(809f0e479e908154693071477e8d5f53) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c85cce60c72cc84b91b5548fe6df7d2f') in 0.0365813 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/World/Models/GLB format/trap-spikes-large.glb
+  artifactKey: Guid(fe3e9817616a46641a5aa1db75c6e0d6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/trap-spikes-large.glb using Guid(fe3e9817616a46641a5aa1db75c6e0d6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '91b6c010577236f1933ffca232dc7e57') in 0.0123879 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/World/Models/GLB format/tree-pine-small.glb
+  artifactKey: Guid(ccd807ed02597a749a1e9c234b78cc91) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/tree-pine-small.glb using Guid(ccd807ed02597a749a1e9c234b78cc91) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '03999e64ccc53ec797ff3910052765d5') in 0.0127485 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/World/Models/OBJ format/barrel.mtl
+  artifactKey: Guid(bf6d0cf3a75a7e14abf530253f923935) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/barrel.mtl using Guid(bf6d0cf3a75a7e14abf530253f923935) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '301cc23952d85924a29dd147d13b52cc') in 0.0153531 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-low-long.mtl
+  artifactKey: Guid(d42e44f067e203a43a50fa0bf133f939) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-low-long.mtl using Guid(d42e44f067e203a43a50fa0bf133f939) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bceb8eb7fa1218562b48744c9e6cf247') in 0.0149332 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-low-large.mtl
+  artifactKey: Guid(48db5ad5ebda5534ea44c361ba7d160e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-low-large.mtl using Guid(48db5ad5ebda5534ea44c361ba7d160e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5d29171c78164bfdf7d6b12bc18f010') in 0.0139384 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-edge.obj
+  artifactKey: Guid(0e9fcc83d84bd9441bca71e85c8b31a8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-edge.obj using Guid(0e9fcc83d84bd9441bca71e85c8b31a8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '386289666ff739848f5a3f0ed6c6a017') in 0.0337865 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-large-tall.obj
+  artifactKey: Guid(835a4e008d27b314c8328c4908db641b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-large-tall.obj using Guid(835a4e008d27b314c8328c4908db641b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c849b63fba6381a2220727f89af669d9') in 0.0349814 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-low-long.obj
+  artifactKey: Guid(04ddd38d1d2978a44ad78cba9bfe395d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-low-long.obj using Guid(04ddd38d1d2978a44ad78cba9bfe395d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f323887a64af40a5dba9fad3e13dcd7e') in 0.0373265 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-large-slope-narrow.obj
+  artifactKey: Guid(1918057a1d926c848bec9117535b2dad) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-large-slope-narrow.obj using Guid(1918057a1d926c848bec9117535b2dad) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b784c0ca4f97d156e58c5f838261f639') in 0.0405598 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-corner.obj
+  artifactKey: Guid(d0a21027492353548aefaa8c9f2b8de5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-corner.obj using Guid(d0a21027492353548aefaa8c9f2b8de5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f1f8d2fd5508a3b46b04b7ccd7ecf121') in 0.0316807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-corner.obj
+  artifactKey: Guid(6d6747debf3304345a65c3bf0fcbfc28) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-corner.obj using Guid(6d6747debf3304345a65c3bf0fcbfc28) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '094ccb36a58ab2c1087538a31bf06c21') in 0.0380829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-curve-low.mtl
+  artifactKey: Guid(c77467d9ff33be74b8cc6a15270a4c82) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-curve-low.mtl using Guid(c77467d9ff33be74b8cc6a15270a4c82) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd9d9600b0a7edf6b9edefaafc0903b7') in 0.0184544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000058 seconds.
+  path: Assets/World/Models/GLB format/saw.glb
+  artifactKey: Guid(6f23bb027cb642b4d8a89f558cd41fb5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/saw.glb using Guid(6f23bb027cb642b4d8a89f558cd41fb5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e5936a75f0c1367345a913bf2cf5c9e9') in 0.0152714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-long.obj
+  artifactKey: Guid(6c5624d27eab9b84fb38622b1ef406a8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-long.obj using Guid(6c5624d27eab9b84fb38622b1ef406a8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '35361a2096cdcef1dcf00a4a39a02180') in 0.0319377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/arrows.obj
+  artifactKey: Guid(7b00e70c0ced3d245b9514c5ae78a059) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/arrows.obj using Guid(7b00e70c0ced3d245b9514c5ae78a059) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ea25a20fdae48f602462da3e4171c4b1') in 0.0340701 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-low.obj
+  artifactKey: Guid(85da2071179ab2b4caaf06a7b99a1a65) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-low.obj using Guid(85da2071179ab2b4caaf06a7b99a1a65) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c6793963666f06e7d65d64fd8426f5de') in 0.034739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-narrow.mtl
+  artifactKey: Guid(aebd3f3acfbacba4aa59e5eae2463bf4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-narrow.mtl using Guid(aebd3f3acfbacba4aa59e5eae2463bf4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2552d93b42e8272317daf791f2856a51') in 0.0137781 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000188 seconds.
+  path: Assets/World/Models/GLB format/trap-spikes.glb
+  artifactKey: Guid(5d6408fd943c5fb488b306c40fad08c6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/trap-spikes.glb using Guid(5d6408fd943c5fb488b306c40fad08c6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd2e54a123bec1a459f6d2fb9991a80dc') in 0.0162691 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/World/Models/GLB format/sign.glb
+  artifactKey: Guid(d4de2f95164eef847b0a41c3b13c38cb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/sign.glb using Guid(d4de2f95164eef847b0a41c3b13c38cb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01e4a4e36c5227fb78457ac08ea058ac') in 0.0145327 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000076 seconds.
+  path: Assets/World/Models/GLB format/spike-block-wide.glb
+  artifactKey: Guid(796bb1a9556cd4e4183e83125abab392) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/GLB format/spike-block-wide.glb using Guid(796bb1a9556cd4e4183e83125abab392) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c15b122a4e947a42bf511ce99110fa95') in 0.0235815 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000259 seconds.
+  path: Assets/World/Models/OBJ format/arrow.mtl
+  artifactKey: Guid(55cb63411bd70c24d85b98c0c1283fc3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/arrow.mtl using Guid(55cb63411bd70c24d85b98c0c1283fc3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bde85e9717c4c56cce726b7a7e5158f7') in 0.0147764 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/World/Models/FBX format/button-square.fbx
+  artifactKey: Guid(a80c35fdc99b2574f89d2fc395b05f93) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/button-square.fbx using Guid(a80c35fdc99b2574f89d2fc395b05f93) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7c9eb6d657def4cc5995e9c6331ff582') in 0.0469609 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 17
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-large-tall.mtl
+  artifactKey: Guid(e9b1dd07c7b81e048b98231d0dc6cfd4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-large-tall.mtl using Guid(e9b1dd07c7b81e048b98231d0dc6cfd4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f09ca780ecf6b582f58497610007a0ac') in 0.0155535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000062 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-corner-overhang.mtl
+  artifactKey: Guid(4cc1598e97c85bd4dbf97d6bee819fbc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-corner-overhang.mtl using Guid(4cc1598e97c85bd4dbf97d6bee819fbc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4a2d157a1db513e7cd3eedd981b7358f') in 0.0132141 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-curve.mtl
+  artifactKey: Guid(dade182d65eca894eb56873ad5f3d374) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-curve.mtl using Guid(dade182d65eca894eb56873ad5f3d374) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fa7aec193d784d2c44b0bcbb1ed8330d') in 0.0124673 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-curve-low.obj
+  artifactKey: Guid(43ad073ae18e9ad4fa65594f2bd3b1ec) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-curve-low.obj using Guid(43ad073ae18e9ad4fa65594f2bd3b1ec) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b546428f4f7ba4b0ea282433ec65ca0c') in 0.0306032 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/World/Models/OBJ format/block-grass.obj
+  artifactKey: Guid(bd92298661b164a479a8c2dd1cf652d1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass.obj using Guid(bd92298661b164a479a8c2dd1cf652d1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e64b23be76d3a2263d16c31791b5980') in 0.0396543 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-large-slope.obj
+  artifactKey: Guid(6aa5212ffbac2b24c8fdbdc7dc8c6c0c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-large-slope.obj using Guid(6aa5212ffbac2b24c8fdbdc7dc8c6c0c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '107591f293d199957bf5a0a200aa203f') in 0.0403047 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000482 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-corner.obj
+  artifactKey: Guid(826773a1ae423e94890e62e7eac6677f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-corner.obj using Guid(826773a1ae423e94890e62e7eac6677f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '15af771474e47033895943251e61222b') in 0.0395393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000060 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-large-tall.obj
+  artifactKey: Guid(63b22368249a52945a0ae874886899a4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-large-tall.obj using Guid(63b22368249a52945a0ae874886899a4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f54a8e27be944ab33536343f84d40560') in 0.029705 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/block-grass.mtl
+  artifactKey: Guid(8724dc56942eb7f43b830aacdaa67db7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass.mtl using Guid(8724dc56942eb7f43b830aacdaa67db7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '02da1ed0d1bc1125631bed269966e112') in 0.0161223 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000055 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-low.mtl
+  artifactKey: Guid(d5509b31e62f75c4a959a372a2aa1632) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-low.mtl using Guid(d5509b31e62f75c4a959a372a2aa1632) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8e5c2821798bc1d73ebcf67707b3b28a') in 0.0129643 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-large-slope-steep-narrow.mtl
+  artifactKey: Guid(c7cbe0e64c8e3e143996cf14aa7cd9b9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-large-slope-steep-narrow.mtl using Guid(c7cbe0e64c8e3e143996cf14aa7cd9b9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da84363e1bdfd488b32fc420daae2ab4') in 0.0128179 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000251 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-low-long.mtl
+  artifactKey: Guid(9d1347a16e564ef4a85e260d20a91f5c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-low-long.mtl using Guid(9d1347a16e564ef4a85e260d20a91f5c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '58233f3ddd96f5e7918a3c44e62e3bfb') in 0.0158505 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-curve-half.obj
+  artifactKey: Guid(d83b0a6df85cf824294eaa1506dbae09) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-curve-half.obj using Guid(d83b0a6df85cf824294eaa1506dbae09) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '65749bdacda4ae6c80f8ad8737030a43') in 0.0404102 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000216 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-long.obj
+  artifactKey: Guid(48ca67eac7ed9da4bab4ba5829aeadb4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-long.obj using Guid(48ca67eac7ed9da4bab4ba5829aeadb4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '713402833e035c32aed172fb3c1a433d') in 0.0402383 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-large-slope-steep.mtl
+  artifactKey: Guid(93b1cd9b1f8afed4eab4a709bec23240) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-large-slope-steep.mtl using Guid(93b1cd9b1f8afed4eab4a709bec23240) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a8c0e1ec23889b9ff01aa88e32d37ceb') in 0.0141529 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000106 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-hexagon.obj
+  artifactKey: Guid(74ec6fe582cbac542982517468f443da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-hexagon.obj using Guid(74ec6fe582cbac542982517468f443da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0b5ff6856b4c37b1e5691fb1bb1072c') in 0.0345215 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-corner-overhang-low.obj
+  artifactKey: Guid(2313ad592d4585b4fbf992b3cfeca2bb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-corner-overhang-low.obj using Guid(2313ad592d4585b4fbf992b3cfeca2bb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '352557c9216ba356fce6d588bbde10bd') in 0.0379239 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/OBJ format/brick.obj
+  artifactKey: Guid(6a48def2e464aef409ef93ab927983c0) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/brick.obj using Guid(6a48def2e464aef409ef93ab927983c0) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '66a6a2ab664e7eaa35062ba5fdc57d59') in 0.035592 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-low-large.obj
+  artifactKey: Guid(3a8bad024475c684eae38ddd73c1507d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-low-large.obj using Guid(3a8bad024475c684eae38ddd73c1507d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5795dbca1540c966764d0dc254155e86') in 0.0355428 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/bomb.obj
+  artifactKey: Guid(8bfe29fa6f6670242ab3a5df23785674) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/bomb.obj using Guid(8bfe29fa6f6670242ab3a5df23785674) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '01d6ab8dbb1dea425b63c8b439435920') in 0.036307 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-large-tall.obj
+  artifactKey: Guid(c31c9f9bac5655848a53de7a1eed1e3f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-large-tall.obj using Guid(c31c9f9bac5655848a53de7a1eed1e3f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bcd3a17b88e6f14182df2b94571225ea') in 0.0355753 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-low-narrow.obj
+  artifactKey: Guid(4a59143ad93a3d047a48f838ea72fd2a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-low-narrow.obj using Guid(4a59143ad93a3d047a48f838ea72fd2a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e487b5d8ea4a876210471e38f52cb9e0') in 0.0369281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-low.obj
+  artifactKey: Guid(d33efb3cef37a8f42a72700a7022798c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-low.obj using Guid(d33efb3cef37a8f42a72700a7022798c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ca2080455a706bf80a9d3b1cdaa26e8') in 0.0339324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-low-hexagon.obj
+  artifactKey: Guid(0713600be75095042a4f38126c127dfd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-low-hexagon.obj using Guid(0713600be75095042a4f38126c127dfd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bd26d37502b7e5655bbe3f9c4086a98c') in 0.033394 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-large-slope-narrow.obj
+  artifactKey: Guid(d94e709a1fa8a6e4c92a277581929dbd) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-large-slope-narrow.obj using Guid(d94e709a1fa8a6e4c92a277581929dbd) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da2204be1d5caa066ebb5f1e80ae67ee') in 0.036049 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-low-long.obj
+  artifactKey: Guid(0d2301b38b8d18f4d91846581ddfcaff) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-low-long.obj using Guid(0d2301b38b8d18f4d91846581ddfcaff) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e6abc06103a08744afced1aa251f5031') in 0.0364308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-low.mtl
+  artifactKey: Guid(9df4805c2917057449bfa43cacbd2b61) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-low.mtl using Guid(9df4805c2917057449bfa43cacbd2b61) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4c2944a233ff637952a2bca18c67f307') in 0.0145934 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-corner.mtl
+  artifactKey: Guid(a77487f925cca4f4e863fd143b6c9c6e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-corner.mtl using Guid(a77487f925cca4f4e863fd143b6c9c6e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0bf831f662806e804ea16d7c30e293b2') in 0.0153278 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/World/Models/OBJ format/button-round.obj
+  artifactKey: Guid(4ef9138a985bf324f8fac518fa5cccdb) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/button-round.obj using Guid(4ef9138a985bf324f8fac518fa5cccdb) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a51090f779da455390303e29de3ac59e') in 0.0360554 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-low-large.obj
+  artifactKey: Guid(c78a4bdfdc06d4542a91a01261d0420f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-low-large.obj using Guid(c78a4bdfdc06d4542a91a01261d0420f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5d9f5f282ab1b735435b17a846ba05c6') in 0.0346537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-corner.mtl
+  artifactKey: Guid(3176b6d1bfb1cee4dae4d998fc64f9dc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-corner.mtl using Guid(3176b6d1bfb1cee4dae4d998fc64f9dc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '902a39e26dd1a1152bd6cfc75d0af77c') in 0.0148489 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-edge.mtl
+  artifactKey: Guid(4e3ac5d22570af9449b8318448ba44b6) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-edge.mtl using Guid(4e3ac5d22570af9449b8318448ba44b6) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2c29da15385372e401fee60e74ecc6af') in 0.0160675 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000108 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-low-hexagon.mtl
+  artifactKey: Guid(06ada33a62a7cc649b660339489b290e) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-low-hexagon.mtl using Guid(06ada33a62a7cc649b660339489b290e) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'baf167f769703160141813b8acc10b14') in 0.0186721 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-large-tall.mtl
+  artifactKey: Guid(69091d70152352044af9d10241cc6121) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-large-tall.mtl using Guid(69091d70152352044af9d10241cc6121) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '011a79c5832bcb649ff3f27ea86cd115') in 0.0193355 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-large-slope-steep.obj
+  artifactKey: Guid(e365bfb80baab9e4d851521ba71b6dcf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-large-slope-steep.obj using Guid(e365bfb80baab9e4d851521ba71b6dcf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b491fe457c1449da52684351d13298b6') in 0.0509778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/World/Models/OBJ format/fence-rope.mtl
+  artifactKey: Guid(637db14a524633d4aa78fea88ee89d31) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-rope.mtl using Guid(637db14a524633d4aa78fea88ee89d31) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c63451a17df615f451c4c9285ac3e01') in 0.0264754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000094 seconds.
+  path: Assets/World/Models/OBJ format/door-large-open.obj
+  artifactKey: Guid(0bd3dc282f8084244bc92626faa7b400) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/door-large-open.obj using Guid(0bd3dc282f8084244bc92626faa7b400) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'fef01811ff5001e672ad51571e900fad') in 0.037809 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/World/Models/OBJ format/character-oozi.mtl
+  artifactKey: Guid(7f2c234dcc1c7e648851c8c3ff3e041c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/character-oozi.mtl using Guid(7f2c234dcc1c7e648851c8c3ff3e041c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '823e3c5fef386234029fe946d302b45f') in 0.0174776 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000083 seconds.
+  path: Assets/World/Models/OBJ format/character-oopi.mtl
+  artifactKey: Guid(765e34380b0335a4a8c9f0a395d2525f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/character-oopi.mtl using Guid(765e34380b0335a4a8c9f0a395d2525f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '04d57176237a94a04fb650275e951537') in 0.0205051 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/World/Models/OBJ format/fence-low-corner-curved.obj
+  artifactKey: Guid(33e49b822d1f2bb46bde93f93e60172a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-low-corner-curved.obj using Guid(33e49b822d1f2bb46bde93f93e60172a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7c26a7c49f9b5e66c19508916a0c85f5') in 0.0387217 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/OBJ format/fence-rope.obj
+  artifactKey: Guid(9831dac88e0117443b38d5d8a4238a92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-rope.obj using Guid(9831dac88e0117443b38d5d8a4238a92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df598cc345f220e15a73b8e606d06e88') in 0.0396535 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/coin-gold.mtl
+  artifactKey: Guid(4e8116f87da09ce4b95abce28db2ac32) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/coin-gold.mtl using Guid(4e8116f87da09ce4b95abce28db2ac32) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'efd7bfc7e24136ae84de864b675e782e') in 0.0149358 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/World/Models/OBJ format/grass.mtl
+  artifactKey: Guid(ed873669f3cff3b4b9cde94c7bcc0081) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/grass.mtl using Guid(ed873669f3cff3b4b9cde94c7bcc0081) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '359225bf2abb22b69def28f87057b098') in 0.0143419 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000146 seconds.
+  path: Assets/World/Models/OBJ format/crate-strong.mtl
+  artifactKey: Guid(67890e681d5feb948b9e40c8c4930d64) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/crate-strong.mtl using Guid(67890e681d5feb948b9e40c8c4930d64) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0cede988705b30091a6af42c3d9d362a') in 0.0164091 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/World/Models/OBJ format/door-rotate.mtl
+  artifactKey: Guid(c852681a29a9d5b40b563539a5a953da) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/door-rotate.mtl using Guid(c852681a29a9d5b40b563539a5a953da) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd955506241172dc0951a76ea0584d136') in 0.0201637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000073 seconds.
+  path: Assets/World/Models/OBJ format/coin-silver.mtl
+  artifactKey: Guid(00e9c727e85ea7e4e9f5829cfdc5df53) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/coin-silver.mtl using Guid(00e9c727e85ea7e4e9f5829cfdc5df53) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e88d057baa1e8e9b4878844503a3f1b5') in 0.0175324 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000096 seconds.
+  path: Assets/World/Models/OBJ format/flowers-tall.mtl
+  artifactKey: Guid(cb69c6ed44141ed498c3bcb6b0767fbf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/flowers-tall.mtl using Guid(cb69c6ed44141ed498c3bcb6b0767fbf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd1028af05a9f25c8c2c7a7d69090aa36') in 0.0170759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000123 seconds.
+  path: Assets/World/Models/OBJ format/fence-broken.obj
+  artifactKey: Guid(eba304efa0c1ad64fb56d8c865654300) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-broken.obj using Guid(eba304efa0c1ad64fb56d8c865654300) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3056d649ae4a5bf84a4a9d6ddf0e4f8d') in 0.0390359 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/World/Models/OBJ format/door-rotate-large.mtl
+  artifactKey: Guid(b4facd430023fbb46a600cf29ed21d23) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/door-rotate-large.mtl using Guid(b4facd430023fbb46a600cf29ed21d23) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'bbc9c82c3d2ea3d151178a6aa2cce9e0') in 0.0398549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.004440 seconds.
+  path: Assets/World/Models/OBJ format/crate-item.mtl
+  artifactKey: Guid(5e154fb50b946464ebf0dda88d9ac2f3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/crate-item.mtl using Guid(5e154fb50b946464ebf0dda88d9ac2f3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ace077f55a2be6da39d43bea9fac5b81') in 0.0154979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/World/Models/OBJ format/fence-straight.obj
+  artifactKey: Guid(191dcbb231c83cd4a8c5a6cc14840bde) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-straight.obj using Guid(191dcbb231c83cd4a8c5a6cc14840bde) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4082eabccde2a2ef2d76e89b47a156b7') in 0.0392739 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/OBJ format/fence-low-broken.obj
+  artifactKey: Guid(862821b266ece5547a4fcf0fdf8f4f0f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-low-broken.obj using Guid(862821b266ece5547a4fcf0fdf8f4f0f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9bf9d5a64e8b650a5a22db069357f74a') in 0.0456921 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/World/Models/OBJ format/fence-low-corner.obj
+  artifactKey: Guid(5ad8f46a1c14a8f4ea306d6a23a1ac94) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-low-corner.obj using Guid(5ad8f46a1c14a8f4ea306d6a23a1ac94) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e9b18c8fed063c14097a53468b64eb4a') in 0.0562115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+  artifactKey: Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat using Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c6dd5f39bbbbc11da5c3813ee8dc3244') in 0.050574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/OBJ format/jewel.mtl
+  artifactKey: Guid(89c75d8d1ecdd384d851f378a357f119) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/jewel.mtl using Guid(89c75d8d1ecdd384d851f378a357f119) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '82a344cc3a13ad41493b1ba5d5f1b6c8') in 0.0232341 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000321 seconds.
+  path: Assets/World/Models/OBJ format/jewel.obj
+  artifactKey: Guid(272ed7d0ad6b95b4d917333fde8d80df) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/jewel.obj using Guid(272ed7d0ad6b95b4d917333fde8d80df) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b776c1e62fc4b1ce6bbca2f4f631119b') in 0.0619282 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/World/Models/OBJ format/hedge-corner.mtl
+  artifactKey: Guid(59375705c23c3824aaadc2742386c457) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/hedge-corner.mtl using Guid(59375705c23c3824aaadc2742386c457) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '41bb646cdc1c2c27d40b4b67b5d96a91') in 0.019735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/World/Models/OBJ format/platform-overhang.mtl
+  artifactKey: Guid(b95acaaa6b246624fa4d4bd1cc687e64) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/platform-overhang.mtl using Guid(b95acaaa6b246624fa4d4bd1cc687e64) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '56bb053c71ae86c17472787cc85f77ca') in 0.019333 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000231 seconds.
+  path: Assets/World/Models/OBJ format/plant.mtl
+  artifactKey: Guid(16fc1eecf85570f4386403ee1c813ecc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/plant.mtl using Guid(16fc1eecf85570f4386403ee1c813ecc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3034c18b8d790560253f3fa4c0c11df9') in 0.0159961 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000082 seconds.
+  path: Assets/World/Models/OBJ format/key.obj
+  artifactKey: Guid(61cd91325a118d046b28ebb0b0952e3b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/key.obj using Guid(61cd91325a118d046b28ebb0b0952e3b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'c9b9e8480c3b6a53bd4e2ba9c2f80edc') in 0.0351467 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/mushrooms.obj
+  artifactKey: Guid(4b5d5b638d084c4459a7b222fa94b472) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/mushrooms.obj using Guid(4b5d5b638d084c4459a7b222fa94b472) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e8867c5f701cdbea74b560e7fd53ba3b') in 0.0319343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/World/Models/OBJ format/platform-fortified.obj
+  artifactKey: Guid(dfe9a73f0616add43a00c38e89bfde71) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/platform-fortified.obj using Guid(dfe9a73f0616add43a00c38e89bfde71) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '24d9d33d3d0c9af287ffeccdd0bc4c31') in 0.0325639 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/World/Models/OBJ format/pipe.obj
+  artifactKey: Guid(0fa5c51bc55c6034a81d3020a14226c5) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/pipe.obj using Guid(0fa5c51bc55c6034a81d3020a14226c5) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a750d3d8b8f3deeab9b892e43e679668') in 0.0320549 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/World/Models/OBJ format/rocks.obj
+  artifactKey: Guid(0082c3a7d51066146b65d485c995913a) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/rocks.obj using Guid(0082c3a7d51066146b65d485c995913a) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4e33ee985af5020c9ff3817dacfc4a4e') in 0.0302943 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/saw.mtl
+  artifactKey: Guid(e7bd26ea817c8cc4a85de20891874328) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/saw.mtl using Guid(e7bd26ea817c8cc4a85de20891874328) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '14fcda376b3ed7ecaf330d652f0d6abe') in 0.0144131 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000142 seconds.
+  path: Assets/World/Models/OBJ format/platform-overhang.obj
+  artifactKey: Guid(fec1a5eb5ffc5984e922d0bbebefecb1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/platform-overhang.obj using Guid(fec1a5eb5ffc5984e922d0bbebefecb1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ebbd3130d944b5771cd9f9b138dcbb6c') in 0.0365308 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/OBJ format/character-oozi.obj
+  artifactKey: Guid(7aca4222a02d4b44685bd11083eeaa92) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/character-oozi.obj using Guid(7aca4222a02d4b44685bd11083eeaa92) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8836de77394e599065bde3caa8f69048') in 0.0366048 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/World/Models/OBJ format/character-oodi.mtl
+  artifactKey: Guid(ff43b997ec3555449b01baf2812c497c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/character-oodi.mtl using Guid(ff43b997ec3555449b01baf2812c497c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'df7285b28e7bb38ac52caad1c518b7e5') in 0.0158234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000080 seconds.
+  path: Assets/World/Models/OBJ format/crate-strong.obj
+  artifactKey: Guid(dbec22954518fea49bb7be71a04b07c9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/crate-strong.obj using Guid(dbec22954518fea49bb7be71a04b07c9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b1450f19a322bf66f5d16f79f22622ca') in 0.0339326 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-low-large.obj
+  artifactKey: Guid(d906cb27c04e8034a8c33a70730dd0e8) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-low-large.obj using Guid(d906cb27c04e8034a8c33a70730dd0e8) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '17c963a0f2cb8a49d2f675e7557388e0') in 0.0328984 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/World/Models/OBJ format/tree-pine-small.obj
+  artifactKey: Guid(701315bc0563b20429611a7479273edf) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/tree-pine-small.obj using Guid(701315bc0563b20429611a7479273edf) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7d1b3c14c6a6f7ff34203b6b0a81e65d') in 0.0303979 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/World/Models/OBJ format/tree-pine.obj
+  artifactKey: Guid(a6cc7d03dcf455848a384ebe207d5abc) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/tree-pine.obj using Guid(a6cc7d03dcf455848a384ebe207d5abc) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b052001fd2dfed5875f4a3d9fdd0c75e') in 0.0332262 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/World/Models/Textures/variation-a.png
+  artifactKey: Guid(bdf37fb1ef64ca04fa378f900663a05c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/Textures/variation-a.png using Guid(bdf37fb1ef64ca04fa378f900663a05c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d3f4732ea4ab983613782c7f93cd7fe') in 0.0318247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000098 seconds.
+  path: Assets/World/Models/OBJ format/tree-pine-small.mtl
+  artifactKey: Guid(3fe8b1309539aeb44bc5cf1fc07681b1) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/tree-pine-small.mtl using Guid(3fe8b1309539aeb44bc5cf1fc07681b1) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8b02c8cd812605b9d5820a5f3904d9c9') in 0.0148606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000097 seconds.
+  path: Assets/World/Models/OBJ format/trap-spikes-large.mtl
+  artifactKey: Guid(857a15eebb612b043bb53ec2f2ded656) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/trap-spikes-large.mtl using Guid(857a15eebb612b043bb53ec2f2ded656) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '67cb15b6efb16c02edfe9eb80895192d') in 0.0139159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/World/Models/OBJ format/spike-block-wide.obj
+  artifactKey: Guid(f805d19eac25fa842ac99998560bdce4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/spike-block-wide.obj using Guid(f805d19eac25fa842ac99998560bdce4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6cbd4c9009532826ea0e130865ee9ce8') in 0.0325937 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/trap-spikes.mtl
+  artifactKey: Guid(20965ed1c815d1345914e7c2805c3213) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/trap-spikes.mtl using Guid(20965ed1c815d1345914e7c2805c3213) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0d0649ccb283394bb228653ed9d881e9') in 0.0170401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/World/Models/OBJ format/stones.mtl
+  artifactKey: Guid(c5c56bd1d0eea3a49b7ec6018a43f1d3) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/stones.mtl using Guid(c5c56bd1d0eea3a49b7ec6018a43f1d3) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a52d1880c93f77a2813a9de802406038') in 0.0151201 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000065 seconds.
+  path: Assets/World/Models/OBJ format/Textures/colormap.png
+  artifactKey: Guid(543be2e6437b7cb41ad5760253624349) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/Textures/colormap.png using Guid(543be2e6437b7cb41ad5760253624349) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '857af50370f4a50292c3c7a825cf0d2b') in 0.026405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000079 seconds.
+  path: Assets/World/Models/OBJ format/trap-spikes-large.obj
+  artifactKey: Guid(8389ae80f4f3e3043ae847a043d07f98) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/trap-spikes-large.obj using Guid(8389ae80f4f3e3043ae847a043d07f98) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '086b0a09e95bfff8a113b3d3bd7337b4') in 0.0367086 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/OBJ format/character-oodi.obj
+  artifactKey: Guid(fe3bbabbcda7be841846b0a3ea2e4d89) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/character-oodi.obj using Guid(fe3bbabbcda7be841846b0a3ea2e4d89) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '85c8f4edcbf71f4b0403c5ef8776da85') in 0.0375223 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/World/Models/OBJ format/block-grass-overhang-large.obj
+  artifactKey: Guid(d4561bdb41a72c649811b8aa4d24fca2) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-grass-overhang-large.obj using Guid(d4561bdb41a72c649811b8aa4d24fca2) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'b92ebb9c168fd87a1f4cf0971634c8e0') in 0.0334314 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/World/Models/OBJ format/block-snow-overhang-large-slope-steep-narrow.mtl
+  artifactKey: Guid(c233f0d88f7c79d4cb64a00d9ef24a0c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/block-snow-overhang-large-slope-steep-narrow.mtl using Guid(c233f0d88f7c79d4cb64a00d9ef24a0c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4ef888312dafd2840f0331981af2bf76') in 0.0167448 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/World/Models/OBJ format/coin-bronze.obj
+  artifactKey: Guid(49b82ea75c95db64a824e60b99fd52e9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/coin-bronze.obj using Guid(49b82ea75c95db64a824e60b99fd52e9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'aa858e6ae4ed88c1df57d127c3d6f4ad') in 0.0417523 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000560 seconds.
+  path: Assets/Prefabs/UI/Sechaba UI/Key_Icon.jpg
+  artifactKey: Guid(c53eceb3de0df07438f2b0b1893d378d) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/UI/Sechaba UI/Key_Icon.jpg using Guid(c53eceb3de0df07438f2b0b1893d378d) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cdddd63e9f79562c92a05b73a65a114e') in 0.0298927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/World/Models/OBJ format/plant.obj
+  artifactKey: Guid(c2a4a5f679ef7a14498a05202b5e173c) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/plant.obj using Guid(c2a4a5f679ef7a14498a05202b5e173c) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3c837f8cc3c08a6d6ff12754060c0ccb') in 0.0329599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Prefabs/Enviroment/FBX format/tree.fbx
+  artifactKey: Guid(116800e07b8543a4d8e522ceb9b6046b) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Prefabs/Enviroment/FBX format/tree.fbx using Guid(116800e07b8543a4d8e522ceb9b6046b) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5fa82ac9a2265a66137dd461e90163cf') in 0.0348456 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/World/Models/OBJ format/fence-corner.mtl
+  artifactKey: Guid(d6e6c9b7ddcefb448921626931efa1a9) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/fence-corner.mtl using Guid(d6e6c9b7ddcefb448921626931efa1a9) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '28308010374f363a18b9a051eaafa793') in 0.0193163 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000087 seconds.
+  path: Assets/World/Models/FBX format/tree-pine.fbx
+  artifactKey: Guid(a02bce8a18c74a542b7f5f0c344ed62f) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/tree-pine.fbx using Guid(a02bce8a18c74a542b7f5f0c344ed62f) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '88129333700fe33c28a7a633378675b6') in 0.0415417 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/World/Models/FBX format/block-snow-edge.fbx
+  artifactKey: Guid(a98dcedb45bc3bb4c9803e9c0afadcf4) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/block-snow-edge.fbx using Guid(a98dcedb45bc3bb4c9803e9c0afadcf4) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1a996e4f894650eba393004320e5e7e4') in 0.0267412 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/World/Models/FBX format/character-oobi.fbx
+  artifactKey: Guid(700a55228c6f566468067cfebd06cc38) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/FBX format/character-oobi.fbx using Guid(700a55228c6f566468067cfebd06cc38) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '10ab9c8d5d28af14be3b47db520f0d53') in 0.0977293 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 47
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/World/Models/OBJ format/lock.mtl
+  artifactKey: Guid(c1a56bd9fe08ec543bf1240398cdd384) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/World/Models/OBJ format/lock.mtl using Guid(c1a56bd9fe08ec543bf1240398cdd384) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eada6f825ecefbe3ba75a41edbb17499') in 0.013802 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

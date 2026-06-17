@@ -17,21 +17,7 @@ public class WaypointGraphNode
     }
 }
 
-/// <summary>
-/// WaypointGraph: Generic graph ADT for boss enemy patrol paths.
-/// Supports branching paths — at each node the boss randomly picks
-/// one of the available neighbour nodes to travel to next.
-///
-/// SETUP (Inspector on BossEnemy):
-///   - Add waypoint Transforms in order.
-///   - Add edges via AddEdge(from, to) calls or the EdgeEntry list.
-///
-/// Example graph (A=0, B=1, C=2, D=3, F=4):
-///   A -> B, A -> C
-///   B -> D, C -> D
-///   D -> F, F -> A
-/// At node A the boss randomly goes to B or C, then converges back to D.
-/// </summary>
+
 public class WaypointGraph
 {
     private List<WaypointGraphNode> _nodes = new List<WaypointGraphNode>();

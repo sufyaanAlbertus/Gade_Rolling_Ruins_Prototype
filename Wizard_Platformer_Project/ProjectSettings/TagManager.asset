@@ -14,6 +14,7 @@ TagManager:
   - EnemyProjectile
   - 'DefaultSpawnPoint '
   - PlayerProjectile
+  - BossProjectile
   layers:
   - Default
   - TransparentFX

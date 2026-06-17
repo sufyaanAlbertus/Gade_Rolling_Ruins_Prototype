@@ -9,12 +9,12 @@ public class PlayerRespawn : MonoBehaviour
     public Transform currentCheckpoint;
 
     private CharacterController characterController;
+    private bool _hasSpawnedOnce = false;
 
     private void Awake()
     {
         characterController = GetComponent<CharacterController>();
 
-        // Prevent player from being destroyed on scene reload
         if (FindObjectsOfType<PlayerRespawn>().Length > 1)
         {
             Destroy(gameObject);
@@ -23,15 +23,8 @@ public class PlayerRespawn : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
-    private void OnEnable()
-    {
-        GameManager.RegisterPlayer(this);
-    }
-
-    private void OnDisable()
-    {
-        GameManager.UnregisterPlayer();
-    }
+    private void OnEnable() { GameManager.RegisterPlayer(this); }
+    private void OnDisable() { GameManager.UnregisterPlayer(); }
 
     private void Start()
     {
@@ -53,10 +46,10 @@ public class PlayerRespawn : MonoBehaviour
         Debug.Log($"[PlayerRespawn] Checkpoint set: {checkpoint.name}");
     }
 
-    public void LoseLife()
-    {
-        GameManager.Instance?.LoseLife();
-    }
+    public void LoseLife() { GameManager.Instance?.LoseLife(); }
+
+    /// <summary>Called by GameManager on every scene load — suppresses SFX on first spawn.</summary>
+    public void ResetSpawnFlag() => _hasSpawnedOnce = false;
 
     public void Respawn()
     {
@@ -72,7 +65,12 @@ public class PlayerRespawn : MonoBehaviour
 
         MoveToPosition(spawnPoint.position);
         Debug.Log($"[PlayerRespawn] Respawned at: {spawnPoint.name}");
-        SFXManager.Instance?.Play("respawn");
+
+        // Only play SFX after the first spawn in a level
+        if (_hasSpawnedOnce)
+            SFXManager.Instance?.Play("respawn");
+        else
+            _hasSpawnedOnce = true;
     }
 
     public void ResetToDefaultSpawn()

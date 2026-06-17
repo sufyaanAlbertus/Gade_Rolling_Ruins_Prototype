@@ -6,10 +6,7 @@ using UnityEngine.InputSystem;
 public class LevelExit : MonoBehaviour
 {
     [Header("Scene Transition")]
-    [Tooltip("Exact name of the scene to load (must be in Build Settings).")]
     public string nextSceneName;
-
-    [Tooltip("Seconds to wait after interact before loading next scene — lets exit sound play fully.")]
     public float exitDelay = 0.8f;
 
     [Header("Visual Feedback")]
@@ -17,7 +14,6 @@ public class LevelExit : MonoBehaviour
     public GameObject unlockedVisual;
 
     [Header("Interact Prompt")]
-    [Tooltip("'Press E to Enter' UI — shown when unlocked AND player is in range.")]
     public GameObject interactPrompt;
 
     [Header("Audio (optional)")]
@@ -30,10 +26,7 @@ public class LevelExit : MonoBehaviour
 
     private PlayerControls _controls;
 
-    private void Awake()
-    {
-        _controls = new PlayerControls();
-    }
+    private void Awake() { _controls = new PlayerControls(); }
 
     private void OnEnable()
     {
@@ -58,6 +51,11 @@ public class LevelExit : MonoBehaviour
     {
         if (!_isUnlocked || !_playerInRange || _exiting) return;
         _exiting = true;
+
+        // Hide all UI then show loading screen instantly
+        UIManager.Instance?.HideAllPanels();
+        LoadingScreen.Instance?.ShowPanel();
+
         StartCoroutine(GoToNextLevel());
     }
 
@@ -83,8 +81,7 @@ public class LevelExit : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
         _playerInRange = true;
-        if (_isUnlocked && interactPrompt != null)
-            interactPrompt.SetActive(true);
+        if (_isUnlocked && interactPrompt != null) interactPrompt.SetActive(true);
     }
 
     private void OnTriggerExit(Collider other)
@@ -98,8 +95,7 @@ public class LevelExit : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
         _playerInRange = true;
-        if (_isUnlocked && interactPrompt != null)
-            interactPrompt.SetActive(true);
+        if (_isUnlocked && interactPrompt != null) interactPrompt.SetActive(true);
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -111,29 +107,38 @@ public class LevelExit : MonoBehaviour
 
     private IEnumerator GoToNextLevel()
     {
-        // Hide prompt so player knows something happened
         if (interactPrompt != null) interactPrompt.SetActive(false);
 
-        // Play exit sound
         if (exitSound != null)
             AudioSource.PlayClipAtPoint(exitSound, transform.position);
 
         SFXManager.Instance?.Play("door_interact");
 
-        // Wait for sound to play before loading
-        yield return new WaitForSeconds(exitDelay);
+        // Determine scene name first
+        string scene = !string.IsNullOrEmpty(nextSceneName) ? nextSceneName : null;
 
-        if (!string.IsNullOrEmpty(nextSceneName))
-        {
-            SceneManager.LoadScene(nextSceneName);
-        }
-        else
+        if (scene == null)
         {
             int next = SceneManager.GetActiveScene().buildIndex + 1;
             if (next < SceneManager.sceneCountInBuildSettings)
-                SceneManager.LoadScene(next);
+                scene = SceneManager.GetSceneByBuildIndex(next).name;
             else
-                Debug.LogWarning("[LevelExit] No next scene. Set nextSceneName or add scenes to Build Settings.");
+            {
+                Debug.LogWarning("[LevelExit] No next scene.");
+                yield break;
+            }
         }
+
+        // Wait for exit sound to play
+        yield return new WaitForSeconds(exitDelay);
+
+        // Hand off to persistent GameManager/LoadingScreen BEFORE this GO is destroyed
+        // GameManager is DontDestroyOnLoad so its coroutines survive the scene change
+        if (GameManager.Instance != null)
+            GameManager.Instance.LoadNextLevel(scene);
+        else if (LoadingScreen.Instance != null)
+            LoadingScreen.Instance.LoadScene(scene);
+        else
+            SceneManager.LoadScene(scene);
     }
 }

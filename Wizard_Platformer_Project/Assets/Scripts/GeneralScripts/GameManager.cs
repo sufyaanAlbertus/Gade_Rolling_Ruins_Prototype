@@ -6,10 +6,6 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance { get; private set; }
 
-    // -----------------------------------------------------------------------
-    // Static registration — SpawnPoint and PlayerRespawn call these directly
-    // No tag search, no timing issues, no stale refs
-    // -----------------------------------------------------------------------
     private static Transform _registeredSpawnPoint;
     private static PlayerRespawn _registeredPlayer;
 
@@ -18,32 +14,20 @@ public class GameManager : MonoBehaviour
         _registeredSpawnPoint = t;
         Debug.Log($"[GameManager] SpawnPoint registered: {t.name}");
     }
-
-    public static void UnregisterSpawnPoint()
-    {
-        _registeredSpawnPoint = null;
-    }
+    public static void UnregisterSpawnPoint() => _registeredSpawnPoint = null;
 
     public static void RegisterPlayer(PlayerRespawn p)
     {
         _registeredPlayer = p;
         Debug.Log($"[GameManager] Player registered: {p.name}");
     }
+    public static void UnregisterPlayer() => _registeredPlayer = null;
 
-    public static void UnregisterPlayer()
-    {
-        _registeredPlayer = null;
-    }
-
-    // -----------------------------------------------------------------------
-    // Inspector fields kept for reference / legacy
-    // -----------------------------------------------------------------------
     [Header("Game Settings")]
     public int maxLives = 3;
 
     [Header("Scene Names")]
     public string mainMenuScene = "BeginnerLevel";
-    public string beginnerScene = "BeginnerLevel";
 
     private int currentLives;
     private int currentCoins;
@@ -61,17 +45,9 @@ public class GameManager : MonoBehaviour
     public System.Action OnGameOver;
     public System.Action OnGameStart;
 
-    // -----------------------------------------------------------------------
-    // Unity Lifecycle
-    // -----------------------------------------------------------------------
-
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
+        if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
         DontDestroyOnLoad(gameObject);
         SceneManager.sceneLoaded += OnSceneLoaded;
@@ -100,26 +76,18 @@ public class GameManager : MonoBehaviour
         OnTimeChanged?.Invoke(elapsedTime);
     }
 
-    // -----------------------------------------------------------------------
-    // Scene loading
-    // -----------------------------------------------------------------------
-
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        StopAllCoroutines();
+        // Do NOT call StopAllCoroutines — would kill LoadingScreen.LoadRoutine
         isRespawning = false;
-        // Don't clear registered refs here — SpawnPoint.OnEnable fires
-        // automatically as the new scene's objects wake up
         StartCoroutine(OnSceneLoadedNextFrame());
     }
 
     private IEnumerator OnSceneLoadedNextFrame()
     {
-        // Two frames — all scene Awake/OnEnable/Start calls finish
         yield return null;
         yield return null;
 
-        // Push spawn point into player now that both have registered
         SyncSpawnPointToPlayer();
 
         if (isGameRunning && !isGameOver)
@@ -146,16 +114,14 @@ public class GameManager : MonoBehaviour
         {
             _registeredPlayer.defaultSpawnPoint = _registeredSpawnPoint;
             _registeredPlayer.currentCheckpoint = _registeredSpawnPoint;
-            Debug.Log($"[GameManager] Synced spawn point '{_registeredSpawnPoint.name}' to player.");
+            _registeredPlayer.ResetSpawnFlag();
         }
         else
         {
             if (_registeredSpawnPoint == null)
-                Debug.LogError("[GameManager] No SpawnPoint registered! " +
-                               "Add the SpawnPoint script to your spawn GO.");
+                Debug.LogError("[GameManager] No SpawnPoint registered!");
             if (_registeredPlayer == null)
-                Debug.LogError("[GameManager] No PlayerRespawn registered! " +
-                               "Add the PlayerRespawn script to your player GO.");
+                Debug.LogError("[GameManager] No PlayerRespawn registered!");
         }
     }
 
@@ -170,6 +136,8 @@ public class GameManager : MonoBehaviour
         isGameRunning = true;
         isRespawning = false;
 
+        if (_registeredPlayer != null) _registeredPlayer.ResetSpawnFlag();
+
         NotifyAllUI();
         OnGameStart?.Invoke();
 
@@ -177,9 +145,54 @@ public class GameManager : MonoBehaviour
         SpawnPlayerAtStart();
     }
 
+    /// <summary>Called by level chooser — resets score and loads fresh.</summary>
+    public void LoadLevel(string sceneName)
+    {
+        if (string.IsNullOrEmpty(sceneName))
+        {
+            Debug.LogError("[GameManager] LoadLevel — scene name is empty!");
+            return;
+        }
+
+        ResetGameState();
+        isGameOver = false;
+        isGameRunning = true;
+        isRespawning = false;
+
+        NotifyAllUI();
+        OnGameStart?.Invoke();
+
+        if (LoadingScreen.Instance != null)
+            LoadingScreen.Instance.LoadScene(sceneName);
+        else
+            SceneManager.LoadScene(sceneName);
+    }
+
+    /// <summary>Called by LevelExit — preserves lives/coins/score across levels.</summary>
+    public void LoadNextLevel(string sceneName)
+    {
+        if (string.IsNullOrEmpty(sceneName))
+        {
+            Debug.LogError("[GameManager] LoadNextLevel — scene name is empty!");
+            return;
+        }
+
+        isGameOver = false;
+        isRespawning = false;
+
+        // Route through LoadingScreen on this persistent GO — survives scene change
+        if (LoadingScreen.Instance != null)
+        {
+            LoadingScreen.Instance.LoadScene(sceneName);
+        }
+        else
+        {
+            SceneManager.LoadScene(sceneName);
+        }
+    }
+
     public void RestartGame()
     {
-        StopAllCoroutines();
         isRespawning = false;
 
         ResetGameState();
@@ -188,30 +201,32 @@ public class GameManager : MonoBehaviour
 
         NotifyAllUI();
 
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        string scene = SceneManager.GetActiveScene().name;
+        if (LoadingScreen.Instance != null)
+            LoadingScreen.Instance.LoadScene(scene);
+        else
+            SceneManager.LoadScene(scene);
     }
 
     public void ReturnToMainMenu()
     {
-        StopAllCoroutines();
         isGameRunning = false;
         isGameOver = false;
         isRespawning = false;
 
         ResetGameState();
-        SceneManager.LoadScene(mainMenuScene);
-    }
 
-    // -----------------------------------------------------------------------
-    // Spawn
-    // -----------------------------------------------------------------------
+        if (LoadingScreen.Instance != null)
+            LoadingScreen.Instance.LoadScene(mainMenuScene);
+        else
+            SceneManager.LoadScene(mainMenuScene);
+    }
 
     private void SpawnPlayerAtStart()
     {
         if (_registeredPlayer == null || _registeredSpawnPoint == null)
         {
-            Debug.LogError("[GameManager] SpawnPlayerAtStart failed — " +
-                           "player or spawn point not registered.");
+            Debug.LogError("[GameManager] SpawnPlayerAtStart failed — player or spawn not registered.");
             return;
         }
 
@@ -220,15 +235,12 @@ public class GameManager : MonoBehaviour
         _registeredPlayer.Respawn();
     }
 
-    // -----------------------------------------------------------------------
-    // Gameplay
-    // -----------------------------------------------------------------------
-
     public void AddCoin(int amount = 1)
     {
         if (!isGameRunning || isGameOver) return;
         currentCoins += amount;
         OnCoinsChanged?.Invoke(currentCoins);
+        SFXManager.Instance?.Play("coin");
     }
 
     public void LoseLife()
@@ -237,11 +249,10 @@ public class GameManager : MonoBehaviour
 
         currentLives = Mathf.Max(0, currentLives - 1);
         OnLivesChanged?.Invoke(currentLives);
+        SFXManager.Instance?.Play("player_hurt");
 
         if (currentLives <= 0)
-        {
             TriggerGameOver();
-        }
         else
         {
             isRespawning = true;
@@ -252,10 +263,7 @@ public class GameManager : MonoBehaviour
     private IEnumerator RespawnAfterDelay()
     {
         yield return new WaitForSeconds(0.15f);
-
-        if (_registeredPlayer != null)
-            _registeredPlayer.Respawn();
-
+        if (_registeredPlayer != null) _registeredPlayer.Respawn();
         yield return null;
         isRespawning = false;
     }
@@ -266,9 +274,9 @@ public class GameManager : MonoBehaviour
         isGameOver = true;
         isGameRunning = false;
 
+        SFXManager.Instance?.Play("game_over");
         OnGameOver?.Invoke();
-        UIManager.Instance?.ShowEndGameScreen(
-            currentScore, currentCoins, FormatTime(elapsedTime));
+        UIManager.Instance?.ShowEndGameScreen(currentScore, currentCoins, FormatTime(elapsedTime));
     }
 
     public void QuitGame()
@@ -278,10 +286,6 @@ public class GameManager : MonoBehaviour
         UnityEditor.EditorApplication.isPlaying = false;
 #endif
     }
-
-    // -----------------------------------------------------------------------
-    // Helpers
-    // -----------------------------------------------------------------------
 
     private void ResetGameState()
     {

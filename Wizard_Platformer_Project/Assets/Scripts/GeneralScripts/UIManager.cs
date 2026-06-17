@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
@@ -12,9 +12,17 @@ public class UIManager : MonoBehaviour
     public GameObject playerUIPanel;
     public GameObject endGamePanel;
 
-    [Header("Main Menu (Beginner scene only)")]
+    [Header("Level Chooser")]
+    public GameObject levelChooserPanel;
+
+    [Header("Main Menu")]
     public Button playButton;
     public Button quitButtonMain;
+
+    [Header("Scene Names â€” must match Build Settings exactly")]
+    public string beginnerSceneName = "BeginnerLevel";
+    public string advancedSceneName = "AdvanceLevel";
+    public string expertSceneName = "ExpertLevel";
 
     [Header("Player HUD")]
     public TextMeshProUGUI coinText;
@@ -42,9 +50,7 @@ public class UIManager : MonoBehaviour
     public Sprite dialogueDefaultIcon;
 
     [Header("Controls UI")]
-    [Tooltip("Your existing controls panel — toggled by the Show input action (I key / D-pad down)")]
     public GameObject controlsPanel;
-    [Tooltip("Optional close button on the controls panel")]
     public Button closeControlsButton;
 
     [Header("End Game Screen")]
@@ -56,15 +62,8 @@ public class UIManager : MonoBehaviour
     public Button mainMenuButtonEnd;
     public Button quitButtonEnd;
 
-    // -----------------------------------------------------------------------
-    // Private
-    // -----------------------------------------------------------------------
     private PlayerControls _controls;
     private bool _controlsVisible = false;
-
-    // -----------------------------------------------------------------------
-    // Awake
-    // -----------------------------------------------------------------------
 
     private void Awake()
     {
@@ -76,7 +75,6 @@ public class UIManager : MonoBehaviour
     private void OnEnable()
     {
         _controls.Enable();
-        // Uses the "Show" action already in your PlayerControls asset
         _controls.Player.Show.performed += OnToggleControls;
     }
 
@@ -88,16 +86,14 @@ public class UIManager : MonoBehaviour
 
     private void Start()
     {
-        // Wire buttons
-        playButton?.onClick.AddListener(() => GameManager.Instance?.StartGame());
+        playButton?.onClick.AddListener(() => ShowLevelChooser());
         quitButtonMain?.onClick.AddListener(() => GameManager.Instance?.QuitGame());
-        restartButton?.onClick.AddListener(() => GameManager.Instance?.RestartGame());
-        mainMenuButtonEnd?.onClick.AddListener(() => GameManager.Instance?.ReturnToMainMenu());
+        restartButton?.onClick.AddListener(OnRestartClicked);
+        mainMenuButtonEnd?.onClick.AddListener(OnMainMenuClicked);
         quitButtonEnd?.onClick.AddListener(() => GameManager.Instance?.QuitGame());
         dialogueNextButton?.onClick.AddListener(() => DialogueManager.Instance?.ShowNext());
         closeControlsButton?.onClick.AddListener(() => HideControls());
 
-        // Subscribe to GameManager events
         if (GameManager.Instance != null)
         {
             GameManager.Instance.OnCoinsChanged += UpdateCoins;
@@ -107,9 +103,22 @@ public class UIManager : MonoBehaviour
         }
 
         ResetTextValues();
-
-        // Controls panel starts hidden
         if (controlsPanel != null) controlsPanel.SetActive(false);
+    }
+
+    // Hide all UI, show loading panel, then action
+    private void OnRestartClicked()
+    {
+        HideAllPanels();
+        LoadingScreen.Instance?.ShowPanel();
+        GameManager.Instance?.RestartGame();
+    }
+
+    private void OnMainMenuClicked()
+    {
+        HideAllPanels();
+        LoadingScreen.Instance?.ShowPanel();
+        GameManager.Instance?.ReturnToMainMenu();
     }
 
     private void OnDestroy()
@@ -125,21 +134,52 @@ public class UIManager : MonoBehaviour
     }
 
     // -----------------------------------------------------------------------
-    // Controls panel toggle — bound to Player.Show action
+    // Level Chooser
+    // -----------------------------------------------------------------------
+
+    public void ShowLevelChooser()
+    {
+        if (mainMenuPanel != null) mainMenuPanel.SetActive(false);
+        if (levelChooserPanel != null) levelChooserPanel.SetActive(true);
+    }
+
+    public void HideLevelChooser()
+    {
+        if (levelChooserPanel != null) levelChooserPanel.SetActive(false);
+        if (mainMenuPanel != null) mainMenuPanel.SetActive(true);
+    }
+
+    public void LoadBeginner()
+    {
+        SFXManager.Instance?.Play("ui_click");
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(beginnerSceneName);
+    }
+
+    public void LoadAdvanced()
+    {
+        SFXManager.Instance?.Play("ui_click");
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(advancedSceneName);
+    }
+
+    public void LoadExpert()
+    {
+        SFXManager.Instance?.Play("ui_click");
+        HideAllPanels();
+        GameManager.Instance?.LoadLevel(expertSceneName);
+    }
+
+    // -----------------------------------------------------------------------
+    // Controls panel
     // -----------------------------------------------------------------------
 
     private void OnToggleControls(InputAction.CallbackContext ctx)
     {
-        // Only works during gameplay
         if (GameManager.Instance == null || !GameManager.Instance.IsRunning()) return;
-
-        // Don't open while dialogue is open
         if (IsDialogueVisible) return;
-
-        if (_controlsVisible)
-            HideControls();
-        else
-            ShowControls();
+        if (_controlsVisible) HideControls();
+        else ShowControls();
     }
 
     public void ShowControls()
@@ -155,10 +195,7 @@ public class UIManager : MonoBehaviour
         if (controlsPanel == null) return;
         controlsPanel.SetActive(false);
         _controlsVisible = false;
-
-        // Only resume if dialogue is also not open
-        if (!IsDialogueVisible)
-            Time.timeScale = 1f;
+        if (!IsDialogueVisible) Time.timeScale = 1f;
     }
 
     // -----------------------------------------------------------------------
@@ -192,21 +229,19 @@ public class UIManager : MonoBehaviour
     {
         HideAllPanels();
         if (endGamePanel != null) endGamePanel.SetActive(true);
-
         if (endTitleText != null) endTitleText.text = "GAME OVER";
         if (endScoreText != null) endScoreText.text = "Score: " + score;
         if (endCoinsText != null) endCoinsText.text = "Coins: " + coins;
         if (endTimeText != null) endTimeText.text = "Time: " + formattedTime;
     }
 
-    private void HideAllPanels()
+    public void HideAllPanels()
     {
         if (mainMenuPanel != null) mainMenuPanel.SetActive(false);
         if (playerUIPanel != null) playerUIPanel.SetActive(false);
         if (endGamePanel != null) endGamePanel.SetActive(false);
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
-
-        // Always close controls and resume time when switching screens
+        if (levelChooserPanel != null) levelChooserPanel.SetActive(false);
         if (controlsPanel != null) controlsPanel.SetActive(false);
         _controlsVisible = false;
         Time.timeScale = 1f;
@@ -220,35 +255,18 @@ public class UIManager : MonoBehaviour
         if (livesText != null) livesText.text = "3";
     }
 
-    // -----------------------------------------------------------------------
-    // HUD updates
-    // -----------------------------------------------------------------------
-
-    private void UpdateCoins(int count)
-    {
-        if (coinText != null) coinText.text = count.ToString();
-    }
-
-    private void UpdateScore(int score)
-    {
-        if (scoreText != null) scoreText.text = "Score: " + score;
-    }
-
+    private void UpdateCoins(int count) { if (coinText != null) coinText.text = count.ToString(); }
+    private void UpdateScore(int score) { if (scoreText != null) scoreText.text = "Score: " + score; }
     private void UpdateLives(int lives)
     {
         if (livesText != null) livesText.text = lives.ToString();
         if (heartIcon != null) heartIcon.color = lives > 0 ? Color.red : Color.gray;
     }
-
     private void UpdateTimer(float time)
     {
         if (timerText != null && GameManager.Instance != null)
             timerText.text = GameManager.Instance.FormatTime(time);
     }
-
-    // -----------------------------------------------------------------------
-    // Key system
-    // -----------------------------------------------------------------------
 
     public void ShowKeyCollected()
     {
@@ -273,10 +291,6 @@ public class UIManager : MonoBehaviour
         Color c = keyIcon.color; c.a = a; keyIcon.color = c;
     }
 
-    // -----------------------------------------------------------------------
-    // Dialogue
-    // -----------------------------------------------------------------------
-
     public void DisplayDialogue(DialogueItem item)
     {
         if (dialoguePanel == null) return;
@@ -294,18 +308,11 @@ public class UIManager : MonoBehaviour
     public void HideDialogue()
     {
         if (dialoguePanel != null) dialoguePanel.SetActive(false);
-
-        // Only resume time if controls panel is also closed
-        if (!_controlsVisible)
-            Time.timeScale = 1f;
+        if (!_controlsVisible) Time.timeScale = 1f;
     }
 
     public bool IsDialogueVisible =>
         dialoguePanel != null && dialoguePanel.activeSelf;
-
-    // -----------------------------------------------------------------------
-    // Punch scale animation
-    // -----------------------------------------------------------------------
 
     private System.Collections.IEnumerator PunchScale(Transform target)
     {
